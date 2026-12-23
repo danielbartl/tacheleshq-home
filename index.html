@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tacheles · See which features your customers use</title>
+<meta name="description" content="Tacheles shows which features your customers actually use. It reads the business events your application already stores. Coming soon.">
+<meta property="og:title" content="Tacheles: Released isn't done.">
+<meta property="og:description" content="See which features your customers actually use, from events you already store. Coming soon.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://tacheleshq.com/">
+<link rel="canonical" href="https://tacheleshq.com/">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+<header>
+  <div class="bar">
+    <a class="logo" href="#top" aria-label="Tacheles, to the top">Tache<b>les</b>.</a>
+    <nav aria-label="Main">
+      <a href="#how">How it works</a>
+      <a href="#see">What you see</a>
+      <a href="#principles">Principles</a>
+      <span class="soon small">Coming soon</span>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="wrap">
+    <div class="split">
+      <div class="stack">
+        <p class="soon">Coming soon</p>
+        <h1>Released isn't <span class="mark">done.</span></h1>
+        <p class="lead">Tacheles shows which features your customers actually use. It reads the business events your application already stores. No tracking code, and no data leaves your servers.</p>
+        <p class="small muted">Self-hosted. One Docker container. Works with MongoDB.</p>
+      </div>
+      <div class="finding">
+        <div class="between"><h2 style="font-size:1.125rem;letter-spacing:0">Features · last month</h2><span class="small muted">Sample data</span></div>
+        <div class="bars">
+          <div><b>Invoicing</b><i style="--share:95%"></i><span>61 of 64</span></div>
+          <div><b>Reporting</b><i style="--share:81%"></i><span>52 of 64</span></div>
+          <div><b>Approvals</b><i style="--share:59%"></i><span>38 of 64</span></div>
+          <div class="pick"><b>Bulk import</b><i style="--share:14%"></i><span>9 of 64</span></div>
+        </div>
+        <div class="between"><span class="small muted">Customers using each feature</span><b>Bulk import: keep, fix or cut?</b></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="dark">
+    <div class="wrap">
+      <h2>Your team shipped it. <span style="color:var(--marker)">Did anyone use it?</span></h2>
+      <div class="cards points">
+        <div><h3>Output isn't outcome.</h3><p class="muted">A release proves the code runs. It doesn't prove anyone needed it.</p></div>
+        <div><h3>Roadmaps reward shipping.</h3><p class="muted">The next feature is planned before anyone has looked at the last one.</p></div>
+        <div><h3>Nobody checks afterwards.</h3><p class="muted">Usage data sits in another tool, with another team, or nowhere at all.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap" id="how">
+    <div><p class="eyebrow">How it works</p><h2>Three steps. No new tracking.</h2></div>
+    <div class="cards">
+      <div class="step">
+        <span class="number" aria-hidden="true">1</span>
+        <h3>Point it at your events</h3>
+        <p>Tacheles reads the business events your application already writes to MongoDB, with a read-only account.</p>
+        <p class="small muted">Each event needs a type and a time, and ideally a customer and a user. Different field names? Set them in the configuration.</p>
+      </div>
+      <div class="step">
+        <span class="number" aria-hidden="true">2</span>
+        <h3>Name your features</h3>
+        <p>One file says which event types make up which feature.</p>
+<pre tabindex="0">features:
+  - id: approvals
+    name: Approvals
+    events:
+      - approval.requested
+      - approval.granted</pre>
+      </div>
+      <div class="step">
+        <span class="number" aria-hidden="true">3</span>
+        <h3>Read the answer</h3>
+        <p>Usage per feature and per customer, compared with the period before.</p>
+        <p class="small muted">Choose the dates and the customer. Export every report as a CSV file.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="fog" id="see">
+    <div class="wrap">
+      <div class="between"><div><p class="eyebrow">What you see</p><h2>Six reports. Six questions.</h2></div><p class="small muted">All figures are sample data</p></div>
+      <div class="cards">
+        <article class="screen">
+          <h3>Features</h3>
+          <p>How many customers and users does each feature have, and is that more than before?</p>
+          <div class="sample">
+            <div class="between"><b>Reporting</b><span>9,310 events, was 7,694</span></div>
+            <div class="between"><b>Bulk import</b><span>312 events, was 427</span></div>
+          </div>
+        </article>
+        <article class="screen">
+          <h3>Trends</h3>
+          <p>Is a new feature catching on, week by week?</p>
+          <div class="sample columns" role="img" aria-label="Sample: use grows every week. The current week has not ended."><i style="--share:12%"></i><i style="--share:22%"></i><i style="--share:35%"></i><i style="--share:52%"></i><i style="--share:74%"></i><i style="--share:100%"></i><i style="--share:58%"></i></div>
+        </article>
+        <article class="screen">
+          <h3>Customers</h3>
+          <p>Who stopped using a feature, who started, and who never tried it?</p>
+          <div class="sample">
+            <div class="between"><b>Nordwerk KG</b><span>Stopped, was 116 events</span></div>
+            <div class="between"><b>Sonnenfeld AG</b><span>Started</span></div>
+          </div>
+        </article>
+        <article class="screen">
+          <h3>Retention</h3>
+          <p>Do customers come back after they first used a feature?</p>
+          <div class="sample weeks" role="img" aria-label="Sample: of 20 customers, 17 came back after one week, 9 after two and 4 after three"><span style="--share:100%"><b>20</b><br>First use</span><span style="--share:85%"><b>17</b><br>Week 1</span><span style="--share:45%"><b>9</b><br>Week 2</span><span style="--share:20%"><b>4</b><br>Week 3</span></div>
+        </article>
+        <article class="screen">
+          <h3>Events</h3>
+          <p>Which events are behind a number?</p>
+          <div class="sample">
+            <div class="between"><span class="mono">invoice.sent</span><span>Nordwerk KG</span></div>
+            <div class="between"><span class="mono">approval.granted</span><span>Sonnenfeld AG</span></div>
+          </div>
+        </article>
+        <article class="screen">
+          <h3>Data quality</h3>
+          <p>What is missing in your events, and what does that do to the numbers?</p>
+          <div class="sample">
+            <div class="between"><b>1,284</b><span>events without a customer</span></div>
+            <div class="between"><b>3</b><span>event types without a feature</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="less">
+    <div class="wrap split">
+      <div class="stack">
+        <h2>Build less.</h2>
+        <p class="lead">Every unused feature still has to be maintained, tested and explained. Tacheles shows you which ones they are. So the next decision is <b>keep, fix or cut</b>, not "what do we build next?"</p>
+      </div>
+      <div class="notes">
+        <div class="note light"><span class="small muted">Sample finding</span><strong>9 of 64 customers use Bulk import.</strong><span>That is 3 fewer than the month before.</span></div>
+        <div class="note dark"><span class="small muted">The name</span><span><i lang="de">Tacheles reden</i> is German for straight talk. The word comes from Hebrew <i>tachlit</i>: purpose, goal. And it ends in "les".</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap" id="principles">
+    <div><p class="eyebrow">Principles</p><h2>Your data stays yours.</h2></div>
+    <div class="cards">
+      <div class="principle"><h3>Read-only</h3><p class="muted">Tacheles needs an account that can only read. It never changes your events.</p></div>
+      <div class="principle"><h3>Self-hosted</h3><p class="muted">One Docker container in your own network. No data leaves it.</p></div>
+      <div class="principle"><h3>No tracking code</h3><p class="muted">It works from the events you already store. Nothing to add to your website.</p></div>
+      <div class="principle"><h3>Exact numbers</h3><p class="muted">Customers and users count once per period and are never added up across days.</p></div>
+      <div class="principle"><h3>Open source</h3><p class="muted">The first release will use the Apache 2.0 license. Read it, run it, change it.</p></div>
+      <div class="principle"><h3>Honest about gaps</h3><p class="muted">If events are incomplete, the report says so next to the number.</p></div>
+    </div>
+  </section>
+
+  <section class="dark" id="soon">
+    <div class="wrap split">
+      <div class="stack">
+        <h2>Coming <span class="mark" style="color:var(--ink)">soon.</span></h2>
+        <p class="lead">Tacheles works, and we are preparing its first release. The source code and the installation guide will be linked here.</p>
+      </div>
+      <div class="stack">
+        <h3>What you will need</h3>
+        <ul class="needs">
+          <li>A MongoDB collection with one document per event</li>
+          <li>A database account that can only read</li>
+          <li>A server that runs Docker</li>
+        </ul>
+        <p class="frank"><b>Straight talk:</b> version 1 has no login. Keep it in your internal network or behind your company login.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="dark" style="border-top:1px solid var(--steel)">
+  <div class="wrap">
+    <div class="between" style="align-items:center">
+      <div class="stack" style="gap:.75rem">
+        <span class="logo">Tache<b>les</b>.</span>
+        <span class="slogan" lang="de">Weniger bauen. Mehr bewirken.</span>
+        <span class="small muted">Build less. Hit the goal.</span>
+      </div>
+      <span class="koddle"><img src="koddle.png" alt="" width="26">by Koddle</span>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
