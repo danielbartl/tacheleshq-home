@@ -60,6 +60,8 @@ nav a:hover { text-decoration: underline; text-underline-offset: .25em; }
 .step pre { padding: .875rem 1rem; background: var(--ink); border-radius: 6px; color: var(--paper); }
 
 .screen { display: grid; grid-template-rows: auto auto 1fr; gap: .875rem; padding: 1.625rem; background: var(--paper); border: 2px solid var(--ink); border-radius: 8px; }
+.dark .screen { color: var(--ink); }
+.dark .eyebrow { color: var(--line); }
 .sample { align-self: end; display: grid; gap: .5rem; padding: .875rem 1rem; background: var(--fog); border-radius: 6px; font-size: .875rem; font-variant-numeric: tabular-nums; }
 .sample.columns { grid-template-columns: repeat(7, 1fr); align-items: end; height: 6.5rem; }
 .sample.columns i { height: var(--share); background: var(--ink); border-radius: 3px 3px 0 0; }
