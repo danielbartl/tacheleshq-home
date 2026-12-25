@@ -51,6 +51,7 @@ nav a:hover { text-decoration: underline; text-underline-offset: .25em; }
 .bars span { font-size: .8125rem; font-variant-numeric: tabular-nums; text-align: right; }
 .bars .pick { background: var(--marker); }
 .bars .pick i { background-color: var(--paper); }
+.asked { justify-self: end; max-width: 85%; padding: .75rem 1rem; background: var(--marker); border-radius: 6px; font-weight: 700; }
 .finding > .between:last-child { padding-top: .75rem; border-top: 1px solid var(--line); }
 
 .points > div { display: grid; gap: .5rem; align-content: start; padding-top: 1rem; border-top: 2px solid var(--marker); }

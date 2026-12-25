@@ -27,6 +27,7 @@
     <nav aria-label="Main">
       <a href="#how">How it works</a>
       <a href="#see">What you see</a>
+      <a href="#ask">Ask</a>
       <a href="#principles">Principles</a>
       <span class="soon small">Coming soon</span>
     </nav>
@@ -39,7 +40,7 @@
       <div class="stack">
         <p class="soon">Coming soon</p>
         <h1>Released isn't <span class="mark">done.</span></h1>
-        <p class="lead">Tacheles shows which features your customers actually use. It reads the business events your application already stores. No tracking code, and no data leaves your servers.</p>
+        <p class="lead">Tacheles shows which features your customers actually use. It reads the business events your application already stores. No tracking code, and Tacheles sends no data anywhere.</p>
         <p class="small muted">Self-hosted. One Docker container. Works with MongoDB.</p>
       </div>
       <div class="finding">
@@ -145,6 +146,22 @@
     </div>
   </section>
 
+  <section class="wrap" id="ask">
+    <div class="split">
+      <div class="stack">
+        <div><p class="eyebrow">AI assistants</p><h2>Or just ask.</h2></div>
+        <p class="lead">Connect an assistant such as Claude and ask in your own words. It answers with the numbers of the reports.</p>
+        <p>This is optional and off by default. The assistant can only read, and it gets numbers, not customer names, unless you allow them.</p>
+        <p class="frank"><b>Straight talk:</b> most assistants send what they read to their provider. Tacheles leaves that decision to you.</p>
+      </div>
+      <div class="finding">
+        <div class="between"><h3>A question to your assistant</h3><span class="small muted">Sample data</span></div>
+        <p class="asked">Which feature lost customers last month?</p>
+        <p><b>Bulk import.</b> 9 of 64 customers used it, 3 fewer than the month before. Events fell from 427 to 312.</p>
+      </div>
+    </div>
+  </section>
+
   <section class="less">
     <div class="wrap split">
       <div class="stack">
@@ -162,7 +179,7 @@
     <div><p class="eyebrow">Principles</p><h2>Your data stays yours.</h2></div>
     <div class="cards">
       <div class="principle"><h3>Read-only</h3><p class="muted">Tacheles needs an account that can only read. It never changes your events.</p></div>
-      <div class="principle"><h3>Self-hosted</h3><p class="muted">One Docker container in your own network. No data leaves it.</p></div>
+      <div class="principle"><h3>Self-hosted</h3><p class="muted">One Docker container in your own network. Tacheles sends nothing out of it.</p></div>
       <div class="principle"><h3>No tracking code</h3><p class="muted">It works from the events you already store. Nothing to add to your website.</p></div>
       <div class="principle"><h3>Exact numbers</h3><p class="muted">Customers and users count once per period and are never added up across days.</p></div>
       <div class="principle"><h3>Open source</h3><p class="muted">The first release will use the Apache 2.0 license. Read it, run it, change it.</p></div>
