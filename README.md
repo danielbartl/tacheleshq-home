@@ -6,4 +6,4 @@ A static page without a build step, tracking, cookies or files from other sites.
 
 To see it locally, run `python3 -m http.server` and open <http://localhost:8000>.
 
-All figures on the page are sample data. The fonts are licensed under the [SIL Open Font License](fonts/LICENSE.txt).
+All figures on the page are sample data. The font is licensed under the [SIL Open Font License](fonts/LICENSE.txt).
