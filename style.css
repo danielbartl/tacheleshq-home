@@ -36,6 +36,8 @@ header .bar { max-width: 75.5rem; margin: 0 auto; padding: .875rem 1.5rem; displ
 nav { display: flex; flex-wrap: wrap; align-items: center; gap: .25rem .5rem; }
 nav a { display: flex; align-items: center; min-height: 44px; padding: 0 .75rem; font-size: .9375rem; font-weight: 600; text-decoration: none; }
 nav a:hover { text-decoration: underline; text-underline-offset: .25em; }
+/* The same words follow right below. */
+@media (max-width: 40rem) { nav .soon { display: none; } }
 
 .split { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 26rem), 1fr)); gap: 3rem 4rem; align-items: center; }
 .stack { display: grid; gap: 1.5rem; justify-items: start; }
@@ -53,6 +55,9 @@ nav a:hover { text-decoration: underline; text-underline-offset: .25em; }
 .bars .pick i { background-color: var(--paper); }
 .asked { justify-self: end; max-width: 85%; padding: .75rem 1rem; background: var(--marker); border-radius: 6px; font-weight: 700; }
 .finding > .between:last-child { padding-top: .75rem; border-top: 1px solid var(--line); }
+
+.shot { display: block; max-width: 100%; height: auto; border: 2px solid var(--ink); border-radius: 8px; box-shadow: 12px 12px 0 var(--marker); }
+@media (min-width: 60rem) { .split.wide { grid-template-columns: minmax(0, 1fr) minmax(0, 1.9fr); } }
 
 .points > div { display: grid; gap: .5rem; align-content: start; padding-top: 1rem; border-top: 2px solid var(--marker); }
 .step { display: grid; gap: .75rem; align-content: start; padding: 1.5rem; background: var(--fog); border-radius: 8px; }

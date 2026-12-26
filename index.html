@@ -27,6 +27,7 @@
     <nav aria-label="Main">
       <a href="#how">How it works</a>
       <a href="#see">What you see</a>
+      <a href="#week">Every Monday</a>
       <a href="#ask">Ask</a>
       <a href="#principles">Principles</a>
       <span class="soon small">Coming soon</span>
@@ -98,7 +99,7 @@
 
   <section class="fog" id="see">
     <div class="wrap">
-      <div class="between"><div><p class="eyebrow">What you see</p><h2>Six reports. Six questions.</h2></div><p class="small muted">All figures are sample data</p></div>
+      <div class="between"><div><p class="eyebrow">What you see</p><h2>Nine questions. Nine answers.</h2></div><p class="small muted">All figures are sample data</p></div>
       <div class="cards">
         <article class="screen">
           <h3>Features</h3>
@@ -127,6 +128,30 @@
           <div class="sample weeks" role="img" aria-label="Sample: of 20 customers, 17 came back after one week, 9 after two and 4 after three"><span style="--share:100%"><b>20</b><br>First use</span><span style="--share:85%"><b>17</b><br>Week 1</span><span style="--share:45%"><b>9</b><br>Week 2</span><span style="--share:20%"><b>4</b><br>Week 3</span></div>
         </article>
         <article class="screen">
+          <h3>Next features</h3>
+          <p>What do customers start with after a feature, and is that more than others do?</p>
+          <div class="sample">
+            <div class="between"><b>After Approvals</b><span>of 41 customers</span></div>
+            <div class="between"><span>Reporting</span><span>61%, others 21%</span></div>
+          </div>
+        </article>
+        <article class="screen">
+          <h3>Customer groups</h3>
+          <p>Do premium customers use a feature more than others?</p>
+          <div class="sample">
+            <div class="between"><b>Bulk import</b><span>Premium 38%</span></div>
+            <div class="between"><span></span><span>Basic 6%</span></div>
+          </div>
+        </article>
+        <article class="screen">
+          <h3>Names</h3>
+          <p>Who is customer 4711? Upload a list, and every report shows names instead of IDs.</p>
+          <div class="sample">
+            <div class="between"><span class="mono">4711</span><b>Nordwerk KG</b></div>
+            <div class="between"><span class="mono">4712</span><b>Sonnenfeld AG</b></div>
+          </div>
+        </article>
+        <article class="screen">
           <h3>Events</h3>
           <p>Which events are behind a number?</p>
           <div class="sample">
@@ -143,6 +168,21 @@
           </div>
         </article>
       </div>
+    </div>
+  </section>
+
+  <section class="wrap" id="week">
+    <div class="split wide">
+      <div class="stack">
+        <div><p class="eyebrow">Every Monday</p><h2>What changed last week?</h2></div>
+        <p class="lead">One page shows what stood out: goals reached or missed, customers newly at risk, and features used much more or less.</p>
+        <p>Each line leads to the report behind it. If nothing happened, the page says so, and you can get on with your week.</p>
+        <p class="small muted">A screenshot of Tacheles. All shops and numbers are invented.</p>
+      </div>
+      <picture>
+        <source media="(max-width: 40rem)" srcset="week-phone.png" width="378" height="791">
+        <img class="shot" src="week.png" width="728" height="682" loading="lazy" alt="The page What changed for 9 to 15 November 2026. A chart of the active customers per week rises from about 150 to just over 200. Abandoned cart emails reached its goal of 80 customers. Three customers are newly at risk: Bechtelar Ceramics, Hintz Books and Collins Kitchen. AI product texts had 25 customers, was 5 in an average week.">
+      </picture>
     </div>
   </section>
 
@@ -204,7 +244,7 @@
   <section class="wrap" id="principles">
     <div><p class="eyebrow">Principles</p><h2>Your data stays yours.</h2></div>
     <div class="cards">
-      <div class="principle"><h3>Read-only</h3><p class="muted">Tacheles reads your events with an account that cannot change them. Decisions you record go into a small database of their own.</p></div>
+      <div class="principle"><h3>Read-only</h3><p class="muted">Tacheles reads your events with an account that cannot change them. Decisions you record and names you upload go into a small database of their own.</p></div>
       <div class="principle"><h3>Self-hosted</h3><p class="muted">One Docker container in your own network. Tacheles sends nothing out of it.</p></div>
       <div class="principle"><h3>No tracking code</h3><p class="muted">It works from the events you already store. Nothing to add to your website.</p></div>
       <div class="principle"><h3>Exact numbers</h3><p class="muted">Customers and users count once per period and are never added up across days.</p></div>
