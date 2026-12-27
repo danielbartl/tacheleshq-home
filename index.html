@@ -44,7 +44,7 @@
         <h1>Released isn't <span class="mark">done.</span></h1>
         <p class="lead">Tacheles shows which features your customers actually use. It reads the business events your application already stores. No tracking code, and Tacheles sends no data anywhere.</p>
         <a class="button" href="#pilot">Become a pilot customer</a>
-        <p class="small muted">Self-hosted. One Docker container. Works with MongoDB.</p>
+        <p class="small muted">Self-hosted. One Docker container. Works with MongoDB, PostgreSQL and Oracle.</p>
       </div>
       <div class="finding">
         <div class="between"><h2 style="font-size:1.125rem;letter-spacing:0">Features · last month</h2><span class="small muted">Sample data</span></div>
@@ -120,8 +120,8 @@
       <div class="step">
         <span class="number" aria-hidden="true">1</span>
         <h3>Point it at your events</h3>
-        <p>Tacheles reads the business events your application already writes to MongoDB, with a read-only account.</p>
-        <p class="small muted">Each event needs a type and a time, and ideally a customer and a user. Different field names? Set them in the configuration. No events yet? <a href="#start">We help you get there.</a></p>
+        <p>Tacheles reads the business events your application already stores in MongoDB, PostgreSQL or Oracle, with a read-only account.</p>
+        <p class="small muted">Each event needs a type and a time, and ideally a customer and a user. In PostgreSQL and Oracle, a view on the tables you already have is enough. Different field names in MongoDB? Set them in the configuration. No events yet? <a href="#start">We help you get there.</a></p>
       </div>
       <div class="step">
         <span class="number" aria-hidden="true">2</span>
@@ -224,7 +224,7 @@
       <div class="stack">
         <h3>What you will need</h3>
         <ul class="needs">
-          <li>A MongoDB collection with one document per event, or the wish to <a href="#start">start with one</a></li>
+          <li>Business events in MongoDB, PostgreSQL or Oracle, or the wish to <a href="#start">start with some</a></li>
           <li>A database account that can only read</li>
           <li>A server that runs Docker</li>
         </ul>
