@@ -28,6 +28,7 @@
       <a href="#week">Every Monday</a>
       <a href="#see">What you see</a>
       <a href="#how">How it works</a>
+      <a href="#start">Getting started</a>
       <a href="#ask">Ask</a>
       <a href="#principles">Principles</a>
       <a class="soon small" href="#pilot">Become a pilot</a>
@@ -120,7 +121,7 @@
         <span class="number" aria-hidden="true">1</span>
         <h3>Point it at your events</h3>
         <p>Tacheles reads the business events your application already writes to MongoDB, with a read-only account.</p>
-        <p class="small muted">Each event needs a type and a time, and ideally a customer and a user. Different field names? Set them in the configuration.</p>
+        <p class="small muted">Each event needs a type and a time, and ideally a customer and a user. Different field names? Set them in the configuration. No events yet? <a href="#start">We help you get there.</a></p>
       </div>
       <div class="step">
         <span class="number" aria-hidden="true">2</span>
@@ -133,6 +134,38 @@
         <h3>Read the answer</h3>
         <p>Usage per feature and per customer, compared with the period before.</p>
         <p class="small muted">Choose the dates and the customer. Export every report as a CSV file.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="fog" id="start">
+    <div class="wrap">
+      <div class="stack">
+        <div><p class="eyebrow">Getting started</p><h2>No events yet? Start with your questions.</h2></div>
+        <p class="lead">Good answers need the right data. So we don't begin with an installation, but with what your team wants to know.</p>
+      </div>
+      <div class="split top">
+        <ol class="path">
+          <li><h3>Questions</h3><p>We look at your product and the process behind it, with product people and developers at one table.</p><p class="small muted"><b>You get</b> the questions that matter to your team.</p></li>
+          <li><h3>Events</h3><p>We choose the few events that answer them, and describe what each one means, when it happens and what it contains.</p><p class="small muted"><b>You get</b> a description your developers can work from. It is yours, with or without Tacheles.</p></li>
+          <li><h3>Setup</h3><p>We set up Tacheles with you, help your developers record the events and check the first data.</p><p class="small muted"><b>You get</b> numbers from real use that you can trust.</p></li>
+          <li><h3>Decisions</h3><p>We set goals for your features and go through the first results with you.</p><p class="small muted"><b>You get</b> a team that knows what is worth building.</p></li>
+        </ol>
+        <div class="stack">
+          <div class="finding" style="margin-bottom:.75rem">
+            <div class="between"><h3>From question to answer</h3><span class="small muted">Sample data</span></div>
+            <dl class="facts">
+              <div><dt>Question</dt><dd>Do customers use approvals?</dd></div>
+              <div><dt>Event</dt><dd><code>invoice.approved</code></dd></div>
+              <div><dt>Happens when</dt><dd>Someone approves an invoice</dd></div>
+              <div><dt>Contains</dt><dd>Customer, user and time</dd></div>
+              <div class="pick"><dt>Answer</dt><dd>Yes, 38 of 64 last month</dd></div>
+            </dl>
+          </div>
+          <p><b>Already have good events?</b> Then we go straight to the setup.</p>
+          <p>How much help you need depends on your product. After a first conversation, you get a clear offer.</p>
+          <a class="button" href="mailto:hello@danielbartl.com?subject=Tacheles%3A%20our%20questions">Tell us your questions</a>
+        </div>
       </div>
     </div>
   </section>
@@ -191,7 +224,7 @@
       <div class="stack">
         <h3>What you will need</h3>
         <ul class="needs">
-          <li>A MongoDB collection with one document per event</li>
+          <li>A MongoDB collection with one document per event, or the wish to <a href="#start">start with one</a></li>
           <li>A database account that can only read</li>
           <li>A server that runs Docker</li>
         </ul>
