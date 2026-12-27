@@ -1,6 +1,6 @@
 # tacheleshq.com
 
-The website of Tacheles, which shows which features your customers actually use. Coming soon.
+The website of Tacheles, which shows which features your customers actually use.
 
 A static page without a build step, tracking, cookies or files from other sites. GitHub Pages publishes the `main` branch. `CNAME` holds the domain.
 
