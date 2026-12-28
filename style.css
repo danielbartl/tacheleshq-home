@@ -30,8 +30,7 @@ a { color: inherit; }
 header { border-bottom: 2px solid var(--ink); }
 header .bar { max-width: 75.5rem; margin: 0 auto; padding: .875rem 1.5rem; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .5rem 2rem; }
 nav { display: flex; flex-wrap: wrap; align-items: center; gap: .25rem .5rem; }
-nav a { display: flex; align-items: center; min-height: 44px; padding: 0 .75rem; font-size: .9375rem; font-weight: 600; text-decoration: none; }
-@media (max-width: 60rem) { nav a { padding-inline: .5rem; } }
+nav a { display: flex; align-items: center; min-height: 44px; padding: 0 .5rem; font-size: .9375rem; font-weight: 600; text-decoration: none; }
 nav a:hover { text-decoration: underline; text-underline-offset: .25em; }
 nav a.soon { min-height: 0; padding: .4rem .9rem; font-weight: 800; }
 .button { display: inline-flex; align-items: center; min-height: 48px; padding: .625rem 1.25rem; background: var(--ink); border-radius: 6px; color: var(--paper); font-weight: 800; text-decoration: none; }
@@ -97,6 +96,12 @@ nav a.soon { min-height: 0; padding: .4rem .9rem; font-weight: 800; }
 
 .principle { padding-left: 1rem; border-left: 4px solid var(--marker); display: grid; gap: .375rem; align-content: start; }
 .principle h3 { font-size: 1.1875rem; }
+.offer { display: grid; gap: 1rem; align-content: start; justify-items: start; padding: 1.625rem; background: var(--paper); border: 2px solid var(--ink); border-radius: 8px; }
+.offer.now { box-shadow: 12px 12px 0 var(--marker); }
+.cards:has(.offer) { gap: 2rem; }
+.offer .button { margin-top: .5rem; }
+.amount { margin-right: .25rem; font-size: clamp(2.5rem, 5vw, 3.5rem); font-weight: 900; letter-spacing: -.03em; line-height: 1; }
+.planned { padding: calc(.4rem - 2px) calc(.9rem - 2px); border: 2px solid var(--ink); border-radius: 6px; font-weight: 800; }
 .needs { padding-left: 1.25rem; display: grid; gap: .5rem; }
 .frank { padding: .75rem 1rem; background: var(--marker); border-radius: 6px; font-size: .9375rem; color: var(--ink); }
 @media (max-width: 40rem) {
