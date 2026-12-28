@@ -42,7 +42,7 @@
       <div class="stack">
         <p class="soon">Now looking for pilot customers</p>
         <h1>Released isn't <span class="mark">done.</span></h1>
-        <p class="lead">Tacheles shows which features your customers actually use. It reads the business events your application already stores. No tracking code, and Tacheles sends no data anywhere.</p>
+        <p class="lead">Tacheles shows which features your customers actually use. It reads the business events your application already stores. No tracking code, and no data leaves your network unless you decide so.</p>
         <a class="button" href="#pilot">Become a pilot customer</a>
         <p class="small muted">Self-hosted. One Docker container. Works with MongoDB, PostgreSQL and Oracle.</p>
       </div>
@@ -76,6 +76,7 @@
         <div><p class="eyebrow">Every Monday</p><h2>Know what needs you.</h2></div>
         <p class="lead">Tacheles opens with a summary of last week: goals reached or missed, customers newly at risk, features used much more or less.</p>
         <p>Below it, you see what needs you today. Click “Done” and get on with your week. If nothing happened, Tacheles says so.</p>
+        <p>If you like, the summary also arrives by email, through your own mail server.</p>
         <p class="small muted">Screenshots of Tacheles. All shops and numbers are invented.</p>
       </div>
       <picture>
@@ -105,12 +106,12 @@
           <img src="now.webp" width="462" height="425" loading="lazy" alt="The last 60 minutes: 62 customers, usually 74, with one bar per minute and the features in use.">
         </article>
         <article class="screen">
-          <h3>What do customers start with next?</h3>
-          <p>Find out which feature leads to another one, and what to recommend.</p>
-          <img src="next.webp" width="392" height="363" loading="lazy" alt="After abandoned cart emails, 89 percent of the customers started with discount codes within four weeks, 39 percent of the others did.">
+          <h3>Where do customers give up?</h3>
+          <p>Choose up to five steps. See how many customers get from one to the next, and after which one they stop.</p>
+          <img src="steps.webp" width="378" height="567" loading="lazy" alt="49 of 167 customers, 29 percent, did all steps within 30 days. 167 imported products, 70 of them used AI product texts, and 49 created discount codes after that. Most stopped after the product import: 61 customers.">
         </article>
       </div>
-      <p class="also"><b>Also inside:</b> trends, retention, customer groups, names instead of IDs, the events behind every number, data quality and CSV files.</p>
+      <p class="also"><b>Also inside:</b> trends, retention, which feature customers start with next, customer groups, names instead of IDs, notes about what happened on a day, descriptions of what each event means, the events behind every number, and data quality.</p>
     </div>
   </section>
 
@@ -133,7 +134,7 @@
         <span class="number" aria-hidden="true">3</span>
         <h3>Read the answer</h3>
         <p>Usage per feature and per customer, compared with the period before.</p>
-        <p class="small muted">Choose the dates and the customer. Export most reports as a CSV file.</p>
+        <p class="small muted">Choose the dates and the customer. Share the answer as a picture or a short text, or save it as a CSV file.</p>
       </div>
     </div>
   </section>
@@ -202,7 +203,7 @@
     <div><p class="eyebrow">Principles</p><h2>Your data stays yours.</h2></div>
     <div class="cards four">
       <div class="principle"><h3>Read-only</h3><p class="muted">Tacheles reads your events with an account that cannot change them. Decisions you record and names you upload go into a small database of their own.</p></div>
-      <div class="principle"><h3>Self-hosted</h3><p class="muted">One Docker container in your own network. No tracking code, and Tacheles sends nothing out.</p></div>
+      <div class="principle"><h3>Self-hosted</h3><p class="muted">One Docker container in your own network. No tracking code. Tacheles sends nothing out, unless you turn on the weekly email or connect an AI assistant.</p></div>
       <div class="principle"><h3>Honest numbers</h3><p class="muted">Every customer counts once. If events are incomplete, the report says so next to the number.</p></div>
       <div class="principle"><h3>No lock-in</h3><p class="muted">Your events stay in your own database. If you write new ones, they follow an open standard, not a format of ours. Most reports can be saved as CSV files.</p></div>
     </div>
