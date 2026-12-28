@@ -207,7 +207,7 @@
   <section class="wrap" id="principles">
     <div><p class="eyebrow">Principles</p><h2>Your data stays yours.</h2></div>
     <div class="cards four">
-      <div class="principle"><h3>Read-only</h3><p class="muted">Tacheles reads your events with an account that cannot change them. Decisions you record and names you upload go into a small database of their own.</p></div>
+      <div class="principle"><h3>Your events stay unchanged</h3><p class="muted">Tacheles reads your events with an account that cannot change them. What you enter, such as goals, decisions and customer names, is stored separately, with a second account.</p></div>
       <div class="principle"><h3>Self-hosted</h3><p class="muted">One Docker container in your own network. No tracking code. Tacheles sends nothing out, unless you turn on the weekly email or connect an AI assistant.</p></div>
       <div class="principle"><h3>Honest numbers</h3><p class="muted">Every customer counts once. If events are incomplete, the report says so next to the number.</p></div>
       <div class="principle"><h3>No lock-in</h3><p class="muted">Your events stay in your own database. If you write new ones, they follow an open standard, not a format of ours. Most reports can be saved as CSV files.</p></div>
@@ -231,7 +231,7 @@
         <h3>What you will need</h3>
         <ul class="needs">
           <li>Business events in MongoDB, PostgreSQL or Oracle, or the wish to <a href="#start">start with some</a></li>
-          <li>A database account that can only read</li>
+          <li>Two database accounts: one that can only read your events, and one for Tacheles' own data</li>
           <li>A server that runs Docker</li>
         </ul>
         <p class="frank"><b>Straight talk:</b> Everybody who can sign in sees all customers. You decide in your company login who that is.</p>
