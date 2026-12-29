@@ -58,6 +58,7 @@ nav a.soon { min-height: 0; padding: .4rem .9rem; font-weight: 800; }
 .finding > .between:last-child { padding-top: .75rem; border-top: 1px solid var(--line); }
 
 .shot { display: block; max-width: 100%; height: auto; border: 2px solid var(--ink); border-radius: 8px; box-shadow: 12px 12px 0 var(--marker); }
+.next { margin-top: 2.5rem; }
 @media (min-width: 60rem) { .split.wide { grid-template-columns: minmax(0, 1fr) minmax(0, 1.9fr); } }
 
 .points > div { display: grid; gap: .5rem; align-content: start; padding-top: 1rem; border-top: 2px solid var(--marker); }
