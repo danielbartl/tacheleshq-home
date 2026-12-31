@@ -1,0 +1,445 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sie wollen nur ein Feature ausliefern · Tacheles</title>
+<meta name="description" content="Wie ein Produktteam in der Feature Factory landet und was die Build Trap damit zu tun hat. Eine kurze Geschichte zum Durchklicken, Szene für Szene.">
+<meta property="og:title" content="Sie wollen nur ein Feature ausliefern.">
+<meta property="og:description" content="Am Tag des Releases gibt es Kuchen. Dann vergeht ein halbes Jahr. Eine kurze Geschichte über Feature Factory und Build Trap.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://tacheleshq.com/de/story/">
+<meta property="og:site_name" content="Tacheles">
+<meta property="og:image" content="https://tacheleshq.com/de/preview.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#ffd60a">
+<link rel="canonical" href="https://tacheleshq.com/de/story/">
+<link rel="alternate" hreflang="en" href="https://tacheleshq.com/story/">
+<link rel="alternate" hreflang="de" href="https://tacheleshq.com/de/story/">
+<link rel="alternate" hreflang="x-default" href="https://tacheleshq.com/story/">
+<link rel="icon" href="../../icon.svg" type="image/svg+xml">
+<link rel="preload" href="../../fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../story/story.css">
+<script>document.documentElement.classList.add('js')</script>
+<script src="../../story/story.js" defer></script>
+</head>
+<body>
+
+<header>
+  <a class="logo" href="../" aria-label="Tacheles, zur Startseite">Tache<b>les</b>.</a>
+  <nav class="steps" aria-label="Szenen">
+    <a href="#start" aria-label="1 von 8"></a>
+    <a href="#release" aria-label="2 von 8"></a>
+    <a href="#excel" aria-label="3 von 8"></a>
+    <a href="#repair" aria-label="4 von 8"></a>
+    <a href="#leaving" aria-label="5 von 8"></a>
+    <a href="#planning" aria-label="6 von 8"></a>
+    <a href="#decide" aria-label="7 von 8"></a>
+    <a href="#end" aria-label="8 von 8"></a>
+  </nav>
+  <a class="language" href="../../story/" hreflang="en" lang="en">English</a>
+  <a href="../">Direkt<span> zum Produkt</span></a>
+</header>
+
+<main data-said="Ihre Antwort:">
+
+<section class="scene yellow" id="start">
+  <div class="ask">
+    <div class="words">
+      <p class="when">Montagmorgen</p>
+      <h1 tabindex="-1">Sie wollen nur ein Feature ausliefern.</h1>
+      <p>Sie machen Software für 64 Unternehmen. Einige davon tippen lange Listen von Hand ein. Also baut Ihr Team einen Datenimport. Gute Idee!</p>
+      <p class="frank"><b>Tacheles gesprochen:</b> Wenn Sie jede Woche mit jedem Kunden sprechen, können Sie hier aufhören. Dann brauchen Sie uns nicht.</p>
+      <a class="button" href="#release">Ausliefern</a>
+    </div>
+    <svg class="picture" viewBox="0 0 520 404" role="img" aria-label="Ein Fließband. Darauf steht eine Kiste, der Datenimport.">
+      <rect x="8" y="302" width="504" height="60" rx="30" fill="#555c69" stroke="#14161a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="44" cy="332" r="17" fill="#fff" stroke="#14161a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="44" cy="332" r="4" fill="#14161a"/><circle cx="152" cy="332" r="17" fill="#fff" stroke="#14161a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="152" cy="332" r="4" fill="#14161a"/><circle cx="260" cy="332" r="17" fill="#fff" stroke="#14161a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="260" cy="332" r="4" fill="#14161a"/><circle cx="368" cy="332" r="17" fill="#fff" stroke="#14161a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="368" cy="332" r="4" fill="#14161a"/><circle cx="476" cy="332" r="17" fill="#fff" stroke="#14161a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="476" cy="332" r="4" fill="#14161a"/>
+      <path class="run" d="M34 302 H486" fill="none" stroke="#fff" stroke-width="5" stroke-dasharray="22 22"/>
+      <path d="M70 364 V398 M450 364 V398" fill="none" stroke="#14161a" stroke-width="12"/>
+      <g><rect x="170" y="159" width="180" height="140" rx="5" fill="#fff" stroke="#14161a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><path d="M170 177 H350" fill="none" stroke="#14161a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><text x="260.0" y="240" text-anchor="middle" font-size="25">Datenimport</text></g>
+    </svg>
+  </div>
+</section>
+
+<section class="scene pink" id="release">
+  <div class="ask">
+    <div class="words">
+      <p class="when">Am Tag des Releases</p>
+      <h1 tabindex="-1">„Wir sind live!“</h1>
+      <p>Die Release Notes sind verschickt, und es gibt Kuchen. Das Ticket ist geschlossen.</p>
+      <p><b>Wie viele Ihrer 64 Kunden werden den Datenimport nutzen?</b></p>
+      <div class="choices">
+        <button type="button">Fast alle</button>
+        <button type="button">Etwa die Hälfte</button>
+        <button type="button">Weniger als zehn</button>
+      </div>
+    </div>
+    <svg class="picture" viewBox="0 0 520 404" role="img" aria-label="Ein Kuchen mit einem Fähnchen, auf dem Live steht, auf dem Fließband.">
+      <rect x="8" y="302" width="504" height="60" rx="30" fill="#555c69" stroke="#14161a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="44" cy="332" r="17" fill="#fff" stroke="#14161a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="44" cy="332" r="4" fill="#14161a"/><circle cx="152" cy="332" r="17" fill="#fff" stroke="#14161a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="152" cy="332" r="4" fill="#14161a"/><circle cx="260" cy="332" r="17" fill="#fff" stroke="#14161a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="260" cy="332" r="4" fill="#14161a"/><circle cx="368" cy="332" r="17" fill="#fff" stroke="#14161a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="368" cy="332" r="4" fill="#14161a"/><circle cx="476" cy="332" r="17" fill="#fff" stroke="#14161a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="476" cy="332" r="4" fill="#14161a"/>
+      <path class="run" d="M34 302 H486" fill="none" stroke="#fff" stroke-width="5" stroke-dasharray="22 22"/>
+      <path d="M70 364 V398 M450 364 V398" fill="none" stroke="#14161a" stroke-width="12"/>
+      <g><rect x="26" y="205" width="120" height="94" rx="5" fill="#fff" stroke="#14161a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><path d="M26 223 H146" fill="none" stroke="#14161a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><text x="86.0" y="260" text-anchor="middle" font-size="17">Datenimport</text></g>
+      <g stroke="#14161a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"><path d="M196 299 V226 Q196 212 210 212 H398 Q412 212 412 226 V299 Z" fill="#fff"/><path d="M196 244 Q214 262 232 244 T268 244 T304 244 T340 244 T376 244 T412 244 V226 Q412 212 398 212 H210 Q196 212 196 226 Z" fill="#ffd60a"/><path d="M180 299 H428" fill="none"/><path d="M304 212 V96" fill="none"/><path d="M304 98 H404 L386 124 L404 150 H304 Z" fill="#c2410c"/></g><text x="347" y="133" text-anchor="middle" font-size="24" style="fill:#fff">LIVE!</text>
+    </svg>
+  </div>
+  <div class="tell">
+    <div class="words">
+      <p class="said" hidden></p>
+      <h2 tabindex="-1">Niemand schaut nach.</h2>
+      <p>Am Dienstag liegt schon das nächste Feature auf dem Band. Ob jemand das letzte nutzt, klären wir später, und später kommt nie. Tacheles zählt für jedes Feature die Kunden, <b>aus den Events, die Ihre Anwendung ohnehin speichert</b>.</p>
+      <a class="button" href="#excel">Das nächste Feature, bitte</a>
+    </div>
+    <div class="compare">
+      <figure>
+        <figcaption>Was Sie sehen</figcaption>
+        <ul class="wall">
+          <li><b>Rechnungen</b></li>
+          <li><b>Berichte</b></li>
+          <li><b>Freigaben</b></li>
+          <li class="new"><b>Datenimport</b></li>
+        </ul>
+        <div class="card"><b>Erledigt</b><p>Das Ticket ist geschlossen.</p></div>
+      </figure>
+      <figure>
+        <figcaption>Mit Tacheles</figcaption>
+        <ul class="wall numbers">
+          <li style="--share: 95%"><b>Rechnungen</b><span>61<i> von 64</i></span></li>
+          <li style="--share: 81%"><b>Berichte</b><span>52<i> von 64</i></span></li>
+          <li style="--share: 59%"><b>Freigaben</b><span>38<i> von 64</i></span></li>
+          <li class="new few" style="--share: 14%"><b>Datenimport</b><span>9<i> von 64</i></span></li>
+        </ul>
+        <div class="card good"><b>9 von 64</b><p>haben ihn letzten Monat genutzt.</p></div>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="scene sky" id="excel">
+  <div class="ask">
+    <div class="words">
+      <p class="when">Zwei Monate später</p>
+      <h1 tabindex="-1">„Geht das auch mit Excel?“</h1>
+      <p>Ein Kunde ruft an. Er ist nett, er ist wichtig, und er hätte es gern bis zum Monatsende.</p>
+      <p><b>Was tun Sie?</b></p>
+      <div class="choices">
+        <button type="button">Bauen</button>
+        <button type="button">Absagen</button>
+        <button type="button">Erst nachsehen</button>
+      </div>
+    </div>
+    <svg class="picture" viewBox="0 0 520 404" role="img" aria-label="Eine Sprechblase fragt: Excel? Darunter zwei Kisten auf dem Band, Datenimport und Kommentare.">
+      <rect x="8" y="302" width="504" height="60" rx="30" fill="#555c69" stroke="#14161a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="44" cy="332" r="17" fill="#fff" stroke="#14161a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="44" cy="332" r="4" fill="#14161a"/><circle cx="152" cy="332" r="17" fill="#fff" stroke="#14161a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="152" cy="332" r="4" fill="#14161a"/><circle cx="260" cy="332" r="17" fill="#fff" stroke="#14161a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="260" cy="332" r="4" fill="#14161a"/><circle cx="368" cy="332" r="17" fill="#fff" stroke="#14161a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="368" cy="332" r="4" fill="#14161a"/><circle cx="476" cy="332" r="17" fill="#fff" stroke="#14161a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="476" cy="332" r="4" fill="#14161a"/>
+      <path class="run" d="M34 302 H486" fill="none" stroke="#fff" stroke-width="5" stroke-dasharray="22 22"/>
+      <path d="M70 364 V398 M450 364 V398" fill="none" stroke="#14161a" stroke-width="12"/>
+      <g><rect x="56" y="182" width="150" height="117" rx="5" fill="#fff" stroke="#14161a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><path d="M56 200 H206" fill="none" stroke="#14161a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><text x="131.0" y="251" text-anchor="middle" font-size="22">Datenimport</text></g>
+      <g><rect x="300" y="170" width="166" height="129" rx="5" fill="#fff" stroke="#14161a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><path d="M300 188 H466" fill="none" stroke="#14161a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><text x="383.0" y="246" text-anchor="middle" font-size="25">Kommentare</text></g>
+      <path d="M172 60 H338 Q350 60 350 72 V114 Q350 126 338 126 H212 L196 152 L182 126 H172 Q160 126 160 114 V72 Q160 60 172 60 Z" fill="#fff" stroke="#14161a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><text x="255.0" y="102" text-anchor="middle" font-size="25">Excel?</text>
+    </svg>
+  </div>
+  <div class="tell">
+    <div class="words">
+      <p class="said" hidden></p>
+      <h2 tabindex="-1">Der lauteste Wunsch gewinnt.</h2>
+      <p>Sie könnten erst nachsehen, aber wo? Also wird es am Ende gebaut, weil jemand gefragt hat. Mit Tacheles sehen Sie: <b>Nur 9 Kunden importieren überhaupt etwas.</b> Dann ist Excel vielleicht gar nicht die Frage. Warum tun es die anderen 55 nicht?</p>
+      <a class="button" href="#repair">Was noch?</a>
+    </div>
+    <div class="compare">
+      <figure>
+        <figcaption>Was Sie sehen</figcaption>
+        <ul class="wall">
+          <li><b>Rechnungen</b></li>
+          <li><b>Berichte</b></li>
+          <li><b>Freigaben</b></li>
+          <li><b>Datenimport</b></li>
+          <li class="new"><b>Kommentare</b></li>
+          <li class="new"><b>Excel-Import</b></li>
+        </ul>
+        <div class="card"><b>Gebaut</b><p>Weil jemand gefragt hat.</p></div>
+      </figure>
+      <figure>
+        <figcaption>Mit Tacheles</figcaption>
+        <ul class="wall numbers">
+          <li style="--share: 95%"><b>Rechnungen</b><span>61<i> von 64</i></span></li>
+          <li style="--share: 81%"><b>Berichte</b><span>52<i> von 64</i></span></li>
+          <li style="--share: 59%"><b>Freigaben</b><span>38<i> von 64</i></span></li>
+          <li class="few" style="--share: 14%"><b>Datenimport</b><span>9<i> von 64</i></span></li>
+          <li class="new few" style="--share: 9%"><b>Kommentare</b><span>6<i> von 64</i></span></li>
+          <li class="new few" style="--share: 3%"><b>Excel-Import</b><span>2<i> von 64</i></span></li>
+        </ul>
+        <div class="card good"><b>2 von 64</b><p>nutzen jetzt den Excel-Import.</p></div>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="scene sand" id="repair">
+  <div class="ask">
+    <div class="words">
+      <p class="when">Drei Monate später</p>
+      <h1 tabindex="-1">„Der Import ist wieder kaputt.“</h1>
+      <p>Es lag am letzten Update. Zwei Entwickler reparieren zwei Tage lang. Das nächste Release muss warten.</p>
+      <p><b>Wie oft lohnt sich das?</b></p>
+      <div class="choices">
+        <button type="button">Jedes Mal</button>
+        <button type="button">Manchmal</button>
+        <button type="button">Keine Ahnung</button>
+      </div>
+    </div>
+    <svg class="picture" viewBox="0 0 520 404" role="img" aria-label="Eine Kiste mit einem Riss auf dem Band, daneben ein Schraubenschlüssel.">
+      <rect x="8" y="302" width="504" height="60" rx="30" fill="#555c69" stroke="#14161a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="44" cy="332" r="17" fill="#fff" stroke="#14161a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="44" cy="332" r="4" fill="#14161a"/><circle cx="152" cy="332" r="17" fill="#fff" stroke="#14161a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="152" cy="332" r="4" fill="#14161a"/><circle cx="260" cy="332" r="17" fill="#fff" stroke="#14161a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="260" cy="332" r="4" fill="#14161a"/><circle cx="368" cy="332" r="17" fill="#fff" stroke="#14161a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="368" cy="332" r="4" fill="#14161a"/><circle cx="476" cy="332" r="17" fill="#fff" stroke="#14161a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="476" cy="332" r="4" fill="#14161a"/>
+      <path class="run" d="M34 302 H486" fill="none" stroke="#fff" stroke-width="5" stroke-dasharray="22 22"/>
+      <path d="M70 364 V398 M450 364 V398" fill="none" stroke="#14161a" stroke-width="12"/>
+      <g><rect x="150" y="151" width="190" height="148" rx="5" fill="#fff" stroke="#14161a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><path d="M150 169 H340" fill="none" stroke="#14161a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><path d="M314 151 L303 172 L321 184 L312 204" fill="none" stroke="#c2410c" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><text x="245.0" y="237" text-anchor="middle" font-size="25">Datenimport</text></g>
+      <g transform="translate(414 196) rotate(28)"><path d="M-13 100 V-8 A34 34 0 0 1 -18 -66 V-34 L0 -22 L18 -34 V-66 A34 34 0 0 1 13 -8 V100 A13 13 0 0 1 -13 100 Z" fill="#c4c9d1" stroke="#14161a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/></g>
+    </svg>
+  </div>
+  <div class="tell">
+    <div class="words">
+      <p class="said" hidden></p>
+      <h2 tabindex="-1">Sie zahlen für jede Kiste.</h2>
+      <p>Jedes Feature muss getestet, erklärt und repariert werden, ob es 61 Kunden nutzen oder 2. Links sehen alle gleich wichtig aus. Rechts <b>sehen Sie, für wen Sie arbeiten</b>.</p>
+      <a class="button" href="#leaving">Weiter</a>
+    </div>
+    <div class="compare">
+      <figure>
+        <figcaption>Was Sie sehen</figcaption>
+        <ul class="wall">
+          <li><b>Rechnungen</b></li>
+          <li><b>Berichte</b></li>
+          <li><b>Freigaben</b></li>
+          <li><b>Datenimport</b></li>
+          <li><b>Kommentare</b></li>
+          <li><b>Excel-Import</b></li>
+          <li class="new"><b>Vorlagen</b></li>
+        </ul>
+        <div class="card"><b>2 Tage</b><p>für irgendwen. Wahrscheinlich.</p></div>
+      </figure>
+      <figure>
+        <figcaption>Mit Tacheles</figcaption>
+        <ul class="wall numbers">
+          <li style="--share: 95%"><b>Rechnungen</b><span>61<i> von 64</i></span></li>
+          <li style="--share: 81%"><b>Berichte</b><span>52<i> von 64</i></span></li>
+          <li style="--share: 59%"><b>Freigaben</b><span>38<i> von 64</i></span></li>
+          <li class="few" style="--share: 14%"><b>Datenimport</b><span>9<i> von 64</i></span></li>
+          <li class="few" style="--share: 9%"><b>Kommentare</b><span>6<i> von 64</i></span></li>
+          <li class="few" style="--share: 3%"><b>Excel-Import</b><span>2<i> von 64</i></span></li>
+          <li class="new" style="--share: 33%"><b>Vorlagen</b><span>21<i> von 64</i></span></li>
+        </ul>
+        <div class="card good"><b>9 Kunden</b><p>und Sie wissen, welche.</p></div>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="scene pink" id="leaving">
+  <div class="ask">
+    <div class="words">
+      <p class="when">Fünf Monate später</p>
+      <h1 tabindex="-1">„Wir kündigen.“</h1>
+      <p>Die E-Mail kommt an einem Freitag. Der Kunde war sechs Jahre bei Ihnen und hat sich nie beschwert.</p>
+      <p><b>Wann ist er wirklich gegangen?</b></p>
+      <div class="choices">
+        <button type="button">Am Freitag</button>
+        <button type="button">Letzten Monat</button>
+        <button type="button">Lange vorher</button>
+      </div>
+    </div>
+    <svg class="picture" viewBox="0 0 520 404" role="img" aria-label="Eine offene Tür. Jemand geht mit einem Koffer hinaus, und das Band läuft weiter.">
+      <rect x="8" y="302" width="504" height="60" rx="30" fill="#555c69" stroke="#14161a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="44" cy="332" r="17" fill="#fff" stroke="#14161a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="44" cy="332" r="4" fill="#14161a"/><circle cx="152" cy="332" r="17" fill="#fff" stroke="#14161a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="152" cy="332" r="4" fill="#14161a"/><circle cx="260" cy="332" r="17" fill="#fff" stroke="#14161a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="260" cy="332" r="4" fill="#14161a"/><circle cx="368" cy="332" r="17" fill="#fff" stroke="#14161a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="368" cy="332" r="4" fill="#14161a"/><circle cx="476" cy="332" r="17" fill="#fff" stroke="#14161a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="476" cy="332" r="4" fill="#14161a"/>
+      <path class="run" d="M34 302 H486" fill="none" stroke="#fff" stroke-width="5" stroke-dasharray="22 22"/>
+      <path d="M70 364 V398 M450 364 V398" fill="none" stroke="#14161a" stroke-width="12"/>
+      <path d="M300 299 V50 H470 V299" fill="#14161a" stroke="#14161a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><path d="M312 299 V62 H458 V299 Z" fill="#a9d8ff"/><path d="M458 62 L500 84 V320 L458 299 Z" fill="#fff" stroke="#14161a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+      <g stroke="#14161a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"><circle cx="386" cy="122" r="25" fill="#ebc7a4"/><path d="M350 238 V188 Q350 154 386 154 Q422 154 422 188 V238 Z" fill="#2456c7"/><path d="M366 238 V297 M406 238 V297" fill="none" stroke-width="16"/><rect x="318" y="226" width="38" height="46" rx="4" fill="#c2410c"/><path d="M328 226 V216 H346 V226" fill="none"/></g>
+      <g><rect x="22" y="218" width="104" height="81" rx="5" fill="#fff" stroke="#14161a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><path d="M22 236 H126" fill="none" stroke="#14161a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><text x="74.0" y="267" text-anchor="middle" font-size="20">Vorlagen</text></g>
+      <g><rect x="148" y="218" width="104" height="81" rx="5" fill="#fff" stroke="#14161a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><path d="M148 236 H252" fill="none" stroke="#14161a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><text x="200.0" y="267" text-anchor="middle" font-size="20">Kalender</text></g>
+    </svg>
+  </div>
+  <div class="tell">
+    <div class="words">
+      <p class="said" hidden></p>
+      <h2 tabindex="-1">Er war längst weg.</h2>
+      <p>Erst hat er die Berichte nicht mehr genutzt, dann die Freigaben. Gemerkt hat es niemand, denn dafür schreibt keiner ein Ticket. Tacheles listet <b>Kunden, die viel weniger nutzen als vier Wochen zuvor</b>, und was sie aufgegeben haben. Das ist der Moment, um anzurufen.</p>
+      <a class="button" href="#planning">Der Nächste, bitte</a>
+    </div>
+    <div class="compare">
+      <figure>
+        <figcaption>Was Sie sehen</figcaption>
+        <ul class="wall">
+          <li><b>Rechnungen</b></li>
+          <li><b>Berichte</b></li>
+          <li><b>Freigaben</b></li>
+          <li><b>Datenimport</b></li>
+          <li><b>Kommentare</b></li>
+          <li><b>Excel-Import</b></li>
+          <li><b>Vorlagen</b></li>
+          <li class="new"><b>Kalender</b></li>
+        </ul>
+        <div class="card"><b>Überrascht</b><p>Es gab kein Ticket.</p></div>
+      </figure>
+      <figure>
+        <figcaption>Mit Tacheles</figcaption>
+        <ul class="wall numbers">
+          <li style="--share: 95%"><b>Rechnungen</b><span>61<i> von 64</i></span></li>
+          <li style="--share: 81%"><b>Berichte</b><span>52<i> von 64</i></span></li>
+          <li style="--share: 59%"><b>Freigaben</b><span>38<i> von 64</i></span></li>
+          <li class="few" style="--share: 14%"><b>Datenimport</b><span>9<i> von 64</i></span></li>
+          <li class="few" style="--share: 9%"><b>Kommentare</b><span>6<i> von 64</i></span></li>
+          <li class="few" style="--share: 3%"><b>Excel-Import</b><span>2<i> von 64</i></span></li>
+          <li style="--share: 33%"><b>Vorlagen</b><span>21<i> von 64</i></span></li>
+          <li class="new few" style="--share: 6%"><b>Kalender</b><span>4<i> von 64</i></span></li>
+        </ul>
+        <div class="card good"><b>Gefährdet</b><p>So stand er seit Wochen auf der Liste.</p></div>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="scene sky" id="planning">
+  <div class="ask">
+    <div class="words">
+      <p class="when">Ein halbes Jahr später</p>
+      <h1 tabindex="-1">„Was bauen wir als Nächstes?“</h1>
+      <p>Die Planungsrunde. Der Vertrieb will einen Chat, die Chefin hat auf einer Messe etwas gesehen, und irgendjemand sagt „KI“.</p>
+      <p><b>Wer entscheidet?</b></p>
+      <div class="choices">
+        <button type="button">Der Lauteste</button>
+        <button type="button">Die Chefin</button>
+        <button type="button">Die Zahlen</button>
+      </div>
+    </div>
+    <svg class="picture" viewBox="0 0 520 404" role="img" aria-label="Drei Sprechblasen, Chat, Messe und KI, über einem vollen Fließband.">
+      <rect x="8" y="302" width="504" height="60" rx="30" fill="#555c69" stroke="#14161a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="44" cy="332" r="17" fill="#fff" stroke="#14161a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="44" cy="332" r="4" fill="#14161a"/><circle cx="152" cy="332" r="17" fill="#fff" stroke="#14161a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="152" cy="332" r="4" fill="#14161a"/><circle cx="260" cy="332" r="17" fill="#fff" stroke="#14161a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="260" cy="332" r="4" fill="#14161a"/><circle cx="368" cy="332" r="17" fill="#fff" stroke="#14161a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="368" cy="332" r="4" fill="#14161a"/><circle cx="476" cy="332" r="17" fill="#fff" stroke="#14161a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="476" cy="332" r="4" fill="#14161a"/>
+      <path class="run" d="M34 302 H486" fill="none" stroke="#fff" stroke-width="5" stroke-dasharray="22 22"/>
+      <path d="M70 364 V398 M450 364 V398" fill="none" stroke="#14161a" stroke-width="12"/>
+      <g><rect x="20" y="218" width="104" height="81" rx="5" fill="#fff" stroke="#14161a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><path d="M20 236 H124" fill="none" stroke="#14161a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><text x="72.0" y="265" text-anchor="middle" font-size="15">Datenimport</text></g>
+      <g><rect x="146" y="218" width="104" height="81" rx="5" fill="#fff" stroke="#14161a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><path d="M146 236 H250" fill="none" stroke="#14161a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><text x="198.0" y="269" text-anchor="middle" font-size="25">Excel</text></g>
+      <g><rect x="272" y="218" width="104" height="81" rx="5" fill="#fff" stroke="#14161a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><path d="M272 236 H376" fill="none" stroke="#14161a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><text x="324.0" y="267" text-anchor="middle" font-size="20">Kalender</text></g>
+      <g><rect x="396" y="218" width="104" height="81" rx="5" fill="#fff" stroke="#14161a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><path d="M396 236 H500" fill="none" stroke="#14161a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><text x="448.0" y="255" text-anchor="middle" font-size="25">Dark</text><text x="448.0" y="283" text-anchor="middle" font-size="25">Mode</text></g>
+      <path d="M24 60 H130 Q142 60 142 72 V114 Q142 126 130 126 H86 L70 152 L56 126 H24 Q12 126 12 114 V72 Q12 60 24 60 Z" fill="#fff" stroke="#14161a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><text x="77.0" y="102" text-anchor="middle" font-size="25">Chat!</text>
+      <path d="M170 24 H336 Q348 24 348 36 V78 Q348 90 336 90 H266 L250 116 L236 90 H170 Q158 90 158 78 V36 Q158 24 170 24 Z" fill="#fff" stroke="#14161a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><text x="253.0" y="66" text-anchor="middle" font-size="25">Messe!</text>
+      <path d="M384 70 H472 Q484 70 484 82 V124 Q484 136 472 136 H456 L440 162 L426 136 H384 Q372 136 372 124 V82 Q372 70 384 70 Z" fill="#fff" stroke="#14161a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><text x="428.0" y="112" text-anchor="middle" font-size="25">KI!</text>
+    </svg>
+  </div>
+  <div class="tell">
+    <div class="words">
+      <p class="said" hidden></p>
+      <h2 tabindex="-1">Willkommen in der Feature Factory.</h2>
+      <p>So heißt ein Team, das ein Feature nach dem anderen ausliefert und nie nachsieht, was aus dem letzten geworden ist. Das Band hält nicht an, weil Ausliefern als Erfolg gilt. Das ist die <b>Build Trap</b>, die Falle des Bauens: Je mehr Sie ausliefern, desto weniger Zeit bleibt für die Frage, ob es geholfen hat.</p>
+      <a class="button" href="#decide">Wie kommen wir da raus?</a>
+    </div>
+    <div class="compare">
+      <figure>
+        <figcaption>Was Sie sehen</figcaption>
+        <ul class="wall">
+          <li><b>Rechnungen</b></li>
+          <li><b>Berichte</b></li>
+          <li><b>Freigaben</b></li>
+          <li><b>Datenimport</b></li>
+          <li><b>Kommentare</b></li>
+          <li><b>Excel-Import</b></li>
+          <li><b>Vorlagen</b></li>
+          <li><b>Kalender</b></li>
+          <li class="new"><b>Dark Mode</b></li>
+        </ul>
+        <div class="card"><b>9 Features</b><p>Und das nächste liegt schon auf dem Band.</p></div>
+      </figure>
+      <figure>
+        <figcaption>Mit Tacheles</figcaption>
+        <ul class="wall numbers">
+          <li style="--share: 95%"><b>Rechnungen</b><span>61<i> von 64</i></span></li>
+          <li style="--share: 81%"><b>Berichte</b><span>52<i> von 64</i></span></li>
+          <li style="--share: 59%"><b>Freigaben</b><span>38<i> von 64</i></span></li>
+          <li class="few" style="--share: 14%"><b>Datenimport</b><span>9<i> von 64</i></span></li>
+          <li class="few" style="--share: 9%"><b>Kommentare</b><span>6<i> von 64</i></span></li>
+          <li class="few" style="--share: 3%"><b>Excel-Import</b><span>2<i> von 64</i></span></li>
+          <li style="--share: 33%"><b>Vorlagen</b><span>21<i> von 64</i></span></li>
+          <li class="few" style="--share: 6%"><b>Kalender</b><span>4<i> von 64</i></span></li>
+          <li class="new" style="--share: 27%"><b>Dark Mode</b><span>17<i> von 64</i></span></li>
+        </ul>
+        <div class="card good"><b>4 von 9</b><p>haben weniger als zehn Kunden.</p></div>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="scene yellow" id="decide">
+  <div class="ask">
+    <div class="words">
+      <p class="when">Heute</p>
+      <h1 tabindex="-1">Band anhalten. Hinsehen.</h1>
+      <p>Den Datenimport haben im vorletzten Monat 12 Kunden genutzt. Letzten Monat waren es 9.</p>
+      <p><b>Was machen Sie damit?</b></p>
+      <div class="choices">
+        <button type="button">Behalten</button>
+        <button type="button">Verbessern</button>
+        <button type="button">Streichen</button>
+      </div>
+    </div>
+    <div class="board">
+        <ul class="wall numbers">
+          <li style="--share: 95%"><b>Rechnungen</b><span>61<i> von 64</i></span></li>
+          <li style="--share: 81%"><b>Berichte</b><span>52<i> von 64</i></span></li>
+          <li style="--share: 59%"><b>Freigaben</b><span>38<i> von 64</i></span></li>
+          <li class="pick few" style="--share: 14%"><b>Datenimport</b><span>9<i> von 64</i></span></li>
+          <li class="few" style="--share: 9%"><b>Kommentare</b><span>6<i> von 64</i></span></li>
+          <li class="few" style="--share: 3%"><b>Excel-Import</b><span>2<i> von 64</i></span></li>
+          <li style="--share: 33%"><b>Vorlagen</b><span>21<i> von 64</i></span></li>
+          <li class="few" style="--share: 6%"><b>Kalender</b><span>4<i> von 64</i></span></li>
+          <li style="--share: 27%"><b>Dark Mode</b><span>17<i> von 64</i></span></li>
+        </ul>
+    </div>
+  </div>
+  <div class="tell">
+    <div class="words">
+      <p class="said" hidden></p>
+      <h2 tabindex="-1">Das war eine Entscheidung.</h2>
+      <p class="variant"><b>Behalten?</b> Gut, wenn die 9 nicht ohne ihn arbeiten können. Schreiben Sie auf, warum, und sehen Sie in ein paar Wochen wieder nach.</p>
+      <p class="variant"><b>Verbessern?</b> Dann rufen Sie erst die 3 an, die aufgehört haben. Und setzen Sie ein Ziel, zum Beispiel 30 Kunden in acht Wochen.</p>
+      <p class="variant"><b>Streichen?</b> Sagen Sie es zuerst den 9. Danach müssen Sie ein Feature weniger testen, erklären und reparieren.</p>
+      <p>Falsch ist keine der drei Antworten. <b>Falsch war, nie zu fragen.</b></p>
+      <a class="button" href="#end">Und jetzt?</a>
+    </div>
+    <div class="board">
+        <ul class="wall numbers">
+          <li style="--share: 95%"><b>Rechnungen</b><span>61<i> von 64</i></span></li>
+          <li style="--share: 81%"><b>Berichte</b><span>52<i> von 64</i></span></li>
+          <li style="--share: 59%"><b>Freigaben</b><span>38<i> von 64</i></span></li>
+          <li class="pick few" style="--share: 14%"><b>Datenimport</b><span>9<i> von 64</i></span></li>
+          <li class="few" style="--share: 9%"><b>Kommentare</b><span>6<i> von 64</i></span></li>
+          <li class="few" style="--share: 3%"><b>Excel-Import</b><span>2<i> von 64</i></span></li>
+          <li style="--share: 33%"><b>Vorlagen</b><span>21<i> von 64</i></span></li>
+          <li class="few" style="--share: 6%"><b>Kalender</b><span>4<i> von 64</i></span></li>
+          <li style="--share: 27%"><b>Dark Mode</b><span>17<i> von 64</i></span></li>
+        </ul>
+    </div>
+  </div>
+</section>
+
+<section class="scene night" id="end">
+  <div class="ask">
+    <div class="words">
+      <h1 tabindex="-1">Live heißt nicht <span class="mark">fertig.</span></h1>
+      <p>Sie wollten Ihren Kunden helfen, und Ausliefern ist nur die Hälfte davon. Die andere Hälfte ist Hinsehen: Wer nutzt es, wer nicht, und wer ist gerade dabei zu gehen?</p>
+      <p><b>Tacheles gesprochen:</b> Das zeigen wir Ihnen jeden Montag. Aus der Build Trap holen können wir Sie nicht. Dafür braucht es ein Team, das das Band anhält und entscheidet.</p>
+      <p class="actions">
+        <a class="button" href="https://demo.tacheleshq.com/" target="_blank" rel="noopener" aria-label="Demo ausprobieren (öffnet einen neuen Tab)">Demo ausprobieren&nbsp;<span aria-hidden="true">↗</span></a>
+        <a class="button outline" href="../#week">Sehen, was Tacheles zeigt</a>
+        <a class="again" href="#start">Von vorn</a>
+      </p>
+      <p class="credit">Den Begriff „Feature Factory“ hat John Cutler bekannt gemacht, und Melissa Perri hat das Buch „Escaping the Build Trap“ geschrieben. Beide haben nichts mit Tacheles zu tun. Die Demo ist auf Englisch.</p>
+    </div>
+    <div class="paper"><svg class="picture" viewBox="0 0 520 404" role="img" aria-label="Das Fließband steht. Darauf steht eine einzige Kiste mit einer Frage: Wer braucht das?">
+      <rect x="8" y="302" width="504" height="60" rx="30" fill="#555c69" stroke="#14161a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="44" cy="332" r="17" fill="#fff" stroke="#14161a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="44" cy="332" r="4" fill="#14161a"/><circle cx="152" cy="332" r="17" fill="#fff" stroke="#14161a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="152" cy="332" r="4" fill="#14161a"/><circle cx="260" cy="332" r="17" fill="#fff" stroke="#14161a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="260" cy="332" r="4" fill="#14161a"/><circle cx="368" cy="332" r="17" fill="#fff" stroke="#14161a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="368" cy="332" r="4" fill="#14161a"/><circle cx="476" cy="332" r="17" fill="#fff" stroke="#14161a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="476" cy="332" r="4" fill="#14161a"/>
+      <path class="" d="M34 302 H486" fill="none" stroke="#fff" stroke-width="5" stroke-dasharray="22 22"/>
+      <path d="M70 364 V398 M450 364 V398" fill="none" stroke="#14161a" stroke-width="12"/>
+      <g><rect x="150" y="127" width="220" height="172" rx="5" fill="#ffd60a" stroke="#14161a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><path d="M150 145 H370" fill="none" stroke="#14161a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><text x="260.0" y="212" text-anchor="middle" font-size="25">Wer</text><text x="260.0" y="239" text-anchor="middle" font-size="25">braucht das?</text></g>
+      <g transform="translate(446 226)"><path d="M0 40 V74" fill="none" stroke="#14161a" stroke-width="10"/><path d="M-18 -44 H18 L44 -18 V18 L18 44 H-18 L-44 18 V-18 Z" fill="#c2410c" stroke="#14161a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><text x="0" y="8" text-anchor="middle" font-size="22" style="fill:#fff">STOPP</text></g>
+    </svg></div>
+  </div>
+</section>
+
+</main>
+
+<footer>Eine erfundene Geschichte mit Beispieldaten.</footer>
+</body>
+</html>

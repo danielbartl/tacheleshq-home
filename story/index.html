@@ -1,0 +1,445 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>You only want to ship a feature · Tacheles</title>
+<meta name="description" content="How a product team ends up in a feature factory, and what the build trap has to do with it. A short story to click through, one scene at a time.">
+<meta property="og:title" content="You only want to ship a feature.">
+<meta property="og:description" content="There’s cake on release day. Then half a year goes by. A short story about the feature factory and the build trap.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://tacheleshq.com/story/">
+<meta property="og:site_name" content="Tacheles">
+<meta property="og:image" content="https://tacheleshq.com/preview.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#ffd60a">
+<link rel="canonical" href="https://tacheleshq.com/story/">
+<link rel="alternate" hreflang="en" href="https://tacheleshq.com/story/">
+<link rel="alternate" hreflang="de" href="https://tacheleshq.com/de/story/">
+<link rel="alternate" hreflang="x-default" href="https://tacheleshq.com/story/">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
+<link rel="preload" href="../fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../story/story.css">
+<script>document.documentElement.classList.add('js')</script>
+<script src="../story/story.js" defer></script>
+</head>
+<body>
+
+<header>
+  <a class="logo" href="../" aria-label="Tacheles, to the start page">Tache<b>les</b>.</a>
+  <nav class="steps" aria-label="Scenes">
+    <a href="#start" aria-label="1 of 8"></a>
+    <a href="#release" aria-label="2 of 8"></a>
+    <a href="#excel" aria-label="3 of 8"></a>
+    <a href="#repair" aria-label="4 of 8"></a>
+    <a href="#leaving" aria-label="5 of 8"></a>
+    <a href="#planning" aria-label="6 of 8"></a>
+    <a href="#decide" aria-label="7 of 8"></a>
+    <a href="#end" aria-label="8 of 8"></a>
+  </nav>
+  <a class="language" href="../de/story/" hreflang="de" lang="de">Deutsch</a>
+  <a href="../">Skip<span> to the product</span></a>
+</header>
+
+<main data-said="Your answer:">
+
+<section class="scene yellow" id="start">
+  <div class="ask">
+    <div class="words">
+      <p class="when">Monday morning</p>
+      <h1 tabindex="-1">You only want to ship a feature.</h1>
+      <p>You make software for 64 companies. Some of them have to type in long lists by hand. So your team builds a bulk import. Good idea!</p>
+      <p class="frank"><b>Straight talk:</b> if you talk to every customer every week, stop here. You don’t need Tacheles.</p>
+      <a class="button" href="#release">Ship it</a>
+    </div>
+    <svg class="picture" viewBox="0 0 520 404" role="img" aria-label="A conveyor belt. On it stands a box, Bulk import.">
+      <rect x="8" y="302" width="504" height="60" rx="30" fill="#555c69" stroke="#14161a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="44" cy="332" r="17" fill="#fff" stroke="#14161a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="44" cy="332" r="4" fill="#14161a"/><circle cx="152" cy="332" r="17" fill="#fff" stroke="#14161a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="152" cy="332" r="4" fill="#14161a"/><circle cx="260" cy="332" r="17" fill="#fff" stroke="#14161a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="260" cy="332" r="4" fill="#14161a"/><circle cx="368" cy="332" r="17" fill="#fff" stroke="#14161a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="368" cy="332" r="4" fill="#14161a"/><circle cx="476" cy="332" r="17" fill="#fff" stroke="#14161a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="476" cy="332" r="4" fill="#14161a"/>
+      <path class="run" d="M34 302 H486" fill="none" stroke="#fff" stroke-width="5" stroke-dasharray="22 22"/>
+      <path d="M70 364 V398 M450 364 V398" fill="none" stroke="#14161a" stroke-width="12"/>
+      <g><rect x="170" y="159" width="180" height="140" rx="5" fill="#fff" stroke="#14161a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><path d="M170 177 H350" fill="none" stroke="#14161a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><text x="260.0" y="227" text-anchor="middle" font-size="25">Bulk</text><text x="260.0" y="254" text-anchor="middle" font-size="25">import</text></g>
+    </svg>
+  </div>
+</section>
+
+<section class="scene pink" id="release">
+  <div class="ask">
+    <div class="words">
+      <p class="when">Release day</p>
+      <h1 tabindex="-1">“It’s live!”</h1>
+      <p>The release notes are out, and there’s cake. The ticket is closed.</p>
+      <p><b>How many of your 64 customers will use the bulk import?</b></p>
+      <div class="choices">
+        <button type="button">Nearly all</button>
+        <button type="button">About half</button>
+        <button type="button">Fewer than ten</button>
+      </div>
+    </div>
+    <svg class="picture" viewBox="0 0 520 404" role="img" aria-label="A cake with a flag that says Live, on the conveyor belt.">
+      <rect x="8" y="302" width="504" height="60" rx="30" fill="#555c69" stroke="#14161a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="44" cy="332" r="17" fill="#fff" stroke="#14161a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="44" cy="332" r="4" fill="#14161a"/><circle cx="152" cy="332" r="17" fill="#fff" stroke="#14161a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="152" cy="332" r="4" fill="#14161a"/><circle cx="260" cy="332" r="17" fill="#fff" stroke="#14161a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="260" cy="332" r="4" fill="#14161a"/><circle cx="368" cy="332" r="17" fill="#fff" stroke="#14161a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="368" cy="332" r="4" fill="#14161a"/><circle cx="476" cy="332" r="17" fill="#fff" stroke="#14161a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="476" cy="332" r="4" fill="#14161a"/>
+      <path class="run" d="M34 302 H486" fill="none" stroke="#fff" stroke-width="5" stroke-dasharray="22 22"/>
+      <path d="M70 364 V398 M450 364 V398" fill="none" stroke="#14161a" stroke-width="12"/>
+      <g><rect x="26" y="205" width="120" height="94" rx="5" fill="#fff" stroke="#14161a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><path d="M26 223 H146" fill="none" stroke="#14161a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><text x="86.0" y="249" text-anchor="middle" font-size="25">Bulk</text><text x="86.0" y="277" text-anchor="middle" font-size="25">import</text></g>
+      <g stroke="#14161a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"><path d="M196 299 V226 Q196 212 210 212 H398 Q412 212 412 226 V299 Z" fill="#fff"/><path d="M196 244 Q214 262 232 244 T268 244 T304 244 T340 244 T376 244 T412 244 V226 Q412 212 398 212 H210 Q196 212 196 226 Z" fill="#ffd60a"/><path d="M180 299 H428" fill="none"/><path d="M304 212 V96" fill="none"/><path d="M304 98 H404 L386 124 L404 150 H304 Z" fill="#c2410c"/></g><text x="347" y="133" text-anchor="middle" font-size="24" style="fill:#fff">LIVE!</text>
+    </svg>
+  </div>
+  <div class="tell">
+    <div class="words">
+      <p class="said" hidden></p>
+      <h2 tabindex="-1">Nobody checks.</h2>
+      <p>By Tuesday, the next feature is on the belt. Whether anyone uses the last one is a question for later, and later never comes. Tacheles counts the customers for each feature, <b>from the events your application already stores</b>.</p>
+      <a class="button" href="#excel">Next feature, please</a>
+    </div>
+    <div class="compare">
+      <figure>
+        <figcaption>What you see</figcaption>
+        <ul class="wall">
+          <li><b>Invoicing</b></li>
+          <li><b>Reporting</b></li>
+          <li><b>Approvals</b></li>
+          <li class="new"><b>Bulk import</b></li>
+        </ul>
+        <div class="card"><b>Done</b><p>The ticket is closed.</p></div>
+      </figure>
+      <figure>
+        <figcaption>With Tacheles</figcaption>
+        <ul class="wall numbers">
+          <li style="--share: 95%"><b>Invoicing</b><span>61<i> of 64</i></span></li>
+          <li style="--share: 81%"><b>Reporting</b><span>52<i> of 64</i></span></li>
+          <li style="--share: 59%"><b>Approvals</b><span>38<i> of 64</i></span></li>
+          <li class="new few" style="--share: 14%"><b>Bulk import</b><span>9<i> of 64</i></span></li>
+        </ul>
+        <div class="card good"><b>9 of 64</b><p>used the bulk import last month.</p></div>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="scene sky" id="excel">
+  <div class="ask">
+    <div class="words">
+      <p class="when">Two months later</p>
+      <h1 tabindex="-1">“Can it read Excel files, too?”</h1>
+      <p>A customer calls. They are friendly, they are important, and they would like to have it by the end of the month.</p>
+      <p><b>What do you do?</b></p>
+      <div class="choices">
+        <button type="button">Build it</button>
+        <button type="button">Say no</button>
+        <button type="button">Look first</button>
+      </div>
+    </div>
+    <svg class="picture" viewBox="0 0 520 404" role="img" aria-label="A speech bubble says: Excel? Below it, two boxes on the belt, Bulk import and Comments.">
+      <rect x="8" y="302" width="504" height="60" rx="30" fill="#555c69" stroke="#14161a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="44" cy="332" r="17" fill="#fff" stroke="#14161a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="44" cy="332" r="4" fill="#14161a"/><circle cx="152" cy="332" r="17" fill="#fff" stroke="#14161a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="152" cy="332" r="4" fill="#14161a"/><circle cx="260" cy="332" r="17" fill="#fff" stroke="#14161a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="260" cy="332" r="4" fill="#14161a"/><circle cx="368" cy="332" r="17" fill="#fff" stroke="#14161a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="368" cy="332" r="4" fill="#14161a"/><circle cx="476" cy="332" r="17" fill="#fff" stroke="#14161a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="476" cy="332" r="4" fill="#14161a"/>
+      <path class="run" d="M34 302 H486" fill="none" stroke="#fff" stroke-width="5" stroke-dasharray="22 22"/>
+      <path d="M70 364 V398 M450 364 V398" fill="none" stroke="#14161a" stroke-width="12"/>
+      <g><rect x="56" y="182" width="150" height="117" rx="5" fill="#fff" stroke="#14161a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><path d="M56 200 H206" fill="none" stroke="#14161a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><text x="131.0" y="238" text-anchor="middle" font-size="25">Bulk</text><text x="131.0" y="265" text-anchor="middle" font-size="25">import</text></g>
+      <g><rect x="300" y="170" width="166" height="129" rx="5" fill="#fff" stroke="#14161a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><path d="M300 188 H466" fill="none" stroke="#14161a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><text x="383.0" y="246" text-anchor="middle" font-size="25">Comments</text></g>
+      <path d="M172 60 H338 Q350 60 350 72 V114 Q350 126 338 126 H212 L196 152 L182 126 H172 Q160 126 160 114 V72 Q160 60 172 60 Z" fill="#fff" stroke="#14161a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><text x="255.0" y="102" text-anchor="middle" font-size="25">Excel?</text>
+    </svg>
+  </div>
+  <div class="tell">
+    <div class="words">
+      <p class="said" hidden></p>
+      <h2 tabindex="-1">The loudest request wins.</h2>
+      <p>You could look first, but where? So in the end it gets built, because somebody asked. With Tacheles, you see that <b>only 9 customers import anything at all</b>. Then Excel may not be the question. Why don’t the other 55?</p>
+      <a class="button" href="#repair">What else?</a>
+    </div>
+    <div class="compare">
+      <figure>
+        <figcaption>What you see</figcaption>
+        <ul class="wall">
+          <li><b>Invoicing</b></li>
+          <li><b>Reporting</b></li>
+          <li><b>Approvals</b></li>
+          <li><b>Bulk import</b></li>
+          <li class="new"><b>Comments</b></li>
+          <li class="new"><b>Excel import</b></li>
+        </ul>
+        <div class="card"><b>Built</b><p>Because somebody asked.</p></div>
+      </figure>
+      <figure>
+        <figcaption>With Tacheles</figcaption>
+        <ul class="wall numbers">
+          <li style="--share: 95%"><b>Invoicing</b><span>61<i> of 64</i></span></li>
+          <li style="--share: 81%"><b>Reporting</b><span>52<i> of 64</i></span></li>
+          <li style="--share: 59%"><b>Approvals</b><span>38<i> of 64</i></span></li>
+          <li class="few" style="--share: 14%"><b>Bulk import</b><span>9<i> of 64</i></span></li>
+          <li class="new few" style="--share: 9%"><b>Comments</b><span>6<i> of 64</i></span></li>
+          <li class="new few" style="--share: 3%"><b>Excel import</b><span>2<i> of 64</i></span></li>
+        </ul>
+        <div class="card good"><b>2 of 64</b><p>use the Excel import now.</p></div>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="scene sand" id="repair">
+  <div class="ask">
+    <div class="words">
+      <p class="when">Three months later</p>
+      <h1 tabindex="-1">“The update broke the import.”</h1>
+      <p>Again. Two developers need two days to repair it. The next release has to wait.</p>
+      <p><b>How often does that pay off?</b></p>
+      <div class="choices">
+        <button type="button">Every time</button>
+        <button type="button">Sometimes</button>
+        <button type="button">No idea</button>
+      </div>
+    </div>
+    <svg class="picture" viewBox="0 0 520 404" role="img" aria-label="A cracked box on the belt with a wrench next to it.">
+      <rect x="8" y="302" width="504" height="60" rx="30" fill="#555c69" stroke="#14161a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="44" cy="332" r="17" fill="#fff" stroke="#14161a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="44" cy="332" r="4" fill="#14161a"/><circle cx="152" cy="332" r="17" fill="#fff" stroke="#14161a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="152" cy="332" r="4" fill="#14161a"/><circle cx="260" cy="332" r="17" fill="#fff" stroke="#14161a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="260" cy="332" r="4" fill="#14161a"/><circle cx="368" cy="332" r="17" fill="#fff" stroke="#14161a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="368" cy="332" r="4" fill="#14161a"/><circle cx="476" cy="332" r="17" fill="#fff" stroke="#14161a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="476" cy="332" r="4" fill="#14161a"/>
+      <path class="run" d="M34 302 H486" fill="none" stroke="#fff" stroke-width="5" stroke-dasharray="22 22"/>
+      <path d="M70 364 V398 M450 364 V398" fill="none" stroke="#14161a" stroke-width="12"/>
+      <g><rect x="150" y="151" width="190" height="148" rx="5" fill="#fff" stroke="#14161a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><path d="M150 169 H340" fill="none" stroke="#14161a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><path d="M314 151 L303 172 L321 184 L312 204" fill="none" stroke="#c2410c" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><text x="245.0" y="223" text-anchor="middle" font-size="25">Bulk</text><text x="245.0" y="250" text-anchor="middle" font-size="25">import</text></g>
+      <g transform="translate(414 196) rotate(28)"><path d="M-13 100 V-8 A34 34 0 0 1 -18 -66 V-34 L0 -22 L18 -34 V-66 A34 34 0 0 1 13 -8 V100 A13 13 0 0 1 -13 100 Z" fill="#c4c9d1" stroke="#14161a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/></g>
+    </svg>
+  </div>
+  <div class="tell">
+    <div class="words">
+      <p class="said" hidden></p>
+      <h2 tabindex="-1">You pay for every box.</h2>
+      <p>Each feature has to be tested, explained and repaired, whether 61 customers use it or 2. On the left, all of them look equally important. On the right, <b>you see what you are working for</b>.</p>
+      <a class="button" href="#leaving">Keep going</a>
+    </div>
+    <div class="compare">
+      <figure>
+        <figcaption>What you see</figcaption>
+        <ul class="wall">
+          <li><b>Invoicing</b></li>
+          <li><b>Reporting</b></li>
+          <li><b>Approvals</b></li>
+          <li><b>Bulk import</b></li>
+          <li><b>Comments</b></li>
+          <li><b>Excel import</b></li>
+          <li class="new"><b>Templates</b></li>
+        </ul>
+        <div class="card"><b>2 days</b><p>for somebody. Probably.</p></div>
+      </figure>
+      <figure>
+        <figcaption>With Tacheles</figcaption>
+        <ul class="wall numbers">
+          <li style="--share: 95%"><b>Invoicing</b><span>61<i> of 64</i></span></li>
+          <li style="--share: 81%"><b>Reporting</b><span>52<i> of 64</i></span></li>
+          <li style="--share: 59%"><b>Approvals</b><span>38<i> of 64</i></span></li>
+          <li class="few" style="--share: 14%"><b>Bulk import</b><span>9<i> of 64</i></span></li>
+          <li class="few" style="--share: 9%"><b>Comments</b><span>6<i> of 64</i></span></li>
+          <li class="few" style="--share: 3%"><b>Excel import</b><span>2<i> of 64</i></span></li>
+          <li class="new" style="--share: 33%"><b>Templates</b><span>21<i> of 64</i></span></li>
+        </ul>
+        <div class="card good"><b>9 customers</b><p>and you know which ones.</p></div>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="scene pink" id="leaving">
+  <div class="ask">
+    <div class="words">
+      <p class="when">Five months later</p>
+      <h1 tabindex="-1">“We’re cancelling.”</h1>
+      <p>The email arrives on a Friday. The customer was with you for six years and never complained.</p>
+      <p><b>When did they really leave?</b></p>
+      <div class="choices">
+        <button type="button">On Friday</button>
+        <button type="button">Last month</button>
+        <button type="button">Long before that</button>
+      </div>
+    </div>
+    <svg class="picture" viewBox="0 0 520 404" role="img" aria-label="An open door. A person with a suitcase is leaving, and the belt keeps running.">
+      <rect x="8" y="302" width="504" height="60" rx="30" fill="#555c69" stroke="#14161a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="44" cy="332" r="17" fill="#fff" stroke="#14161a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="44" cy="332" r="4" fill="#14161a"/><circle cx="152" cy="332" r="17" fill="#fff" stroke="#14161a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="152" cy="332" r="4" fill="#14161a"/><circle cx="260" cy="332" r="17" fill="#fff" stroke="#14161a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="260" cy="332" r="4" fill="#14161a"/><circle cx="368" cy="332" r="17" fill="#fff" stroke="#14161a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="368" cy="332" r="4" fill="#14161a"/><circle cx="476" cy="332" r="17" fill="#fff" stroke="#14161a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="476" cy="332" r="4" fill="#14161a"/>
+      <path class="run" d="M34 302 H486" fill="none" stroke="#fff" stroke-width="5" stroke-dasharray="22 22"/>
+      <path d="M70 364 V398 M450 364 V398" fill="none" stroke="#14161a" stroke-width="12"/>
+      <path d="M300 299 V50 H470 V299" fill="#14161a" stroke="#14161a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><path d="M312 299 V62 H458 V299 Z" fill="#a9d8ff"/><path d="M458 62 L500 84 V320 L458 299 Z" fill="#fff" stroke="#14161a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+      <g stroke="#14161a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"><circle cx="386" cy="122" r="25" fill="#ebc7a4"/><path d="M350 238 V188 Q350 154 386 154 Q422 154 422 188 V238 Z" fill="#2456c7"/><path d="M366 238 V297 M406 238 V297" fill="none" stroke-width="16"/><rect x="318" y="226" width="38" height="46" rx="4" fill="#c2410c"/><path d="M328 226 V216 H346 V226" fill="none"/></g>
+      <g><rect x="22" y="218" width="104" height="81" rx="5" fill="#fff" stroke="#14161a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><path d="M22 236 H126" fill="none" stroke="#14161a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><text x="74.0" y="266" text-anchor="middle" font-size="18">Templates</text></g>
+      <g><rect x="148" y="218" width="104" height="81" rx="5" fill="#fff" stroke="#14161a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><path d="M148 236 H252" fill="none" stroke="#14161a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><text x="200.0" y="267" text-anchor="middle" font-size="20">Calendar</text></g>
+    </svg>
+  </div>
+  <div class="tell">
+    <div class="words">
+      <p class="said" hidden></p>
+      <h2 tabindex="-1">They had left long before.</h2>
+      <p>First they stopped using the reports, then the approvals. Nobody noticed, because nobody opens a ticket for that. Tacheles lists <b>customers who use much less than four weeks before</b>, and what they gave up. That is the time to call.</p>
+      <a class="button" href="#planning">Next, please</a>
+    </div>
+    <div class="compare">
+      <figure>
+        <figcaption>What you see</figcaption>
+        <ul class="wall">
+          <li><b>Invoicing</b></li>
+          <li><b>Reporting</b></li>
+          <li><b>Approvals</b></li>
+          <li><b>Bulk import</b></li>
+          <li><b>Comments</b></li>
+          <li><b>Excel import</b></li>
+          <li><b>Templates</b></li>
+          <li class="new"><b>Calendar</b></li>
+        </ul>
+        <div class="card"><b>Surprised</b><p>There was no ticket.</p></div>
+      </figure>
+      <figure>
+        <figcaption>With Tacheles</figcaption>
+        <ul class="wall numbers">
+          <li style="--share: 95%"><b>Invoicing</b><span>61<i> of 64</i></span></li>
+          <li style="--share: 81%"><b>Reporting</b><span>52<i> of 64</i></span></li>
+          <li style="--share: 59%"><b>Approvals</b><span>38<i> of 64</i></span></li>
+          <li class="few" style="--share: 14%"><b>Bulk import</b><span>9<i> of 64</i></span></li>
+          <li class="few" style="--share: 9%"><b>Comments</b><span>6<i> of 64</i></span></li>
+          <li class="few" style="--share: 3%"><b>Excel import</b><span>2<i> of 64</i></span></li>
+          <li style="--share: 33%"><b>Templates</b><span>21<i> of 64</i></span></li>
+          <li class="new few" style="--share: 6%"><b>Calendar</b><span>4<i> of 64</i></span></li>
+        </ul>
+        <div class="card good"><b>At risk</b><p>The list had them weeks ago.</p></div>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="scene sky" id="planning">
+  <div class="ask">
+    <div class="words">
+      <p class="when">Half a year later</p>
+      <h1 tabindex="-1">“What do we build next?”</h1>
+      <p>The planning meeting. Sales wants a chat, the boss has seen something at a trade fair, and somebody says “AI”.</p>
+      <p><b>Who decides?</b></p>
+      <div class="choices">
+        <button type="button">The loudest</button>
+        <button type="button">The boss</button>
+        <button type="button">The numbers</button>
+      </div>
+    </div>
+    <svg class="picture" viewBox="0 0 520 404" role="img" aria-label="Three speech bubbles, Chat, Trade fair and AI, above a full conveyor belt.">
+      <rect x="8" y="302" width="504" height="60" rx="30" fill="#555c69" stroke="#14161a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="44" cy="332" r="17" fill="#fff" stroke="#14161a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="44" cy="332" r="4" fill="#14161a"/><circle cx="152" cy="332" r="17" fill="#fff" stroke="#14161a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="152" cy="332" r="4" fill="#14161a"/><circle cx="260" cy="332" r="17" fill="#fff" stroke="#14161a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="260" cy="332" r="4" fill="#14161a"/><circle cx="368" cy="332" r="17" fill="#fff" stroke="#14161a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="368" cy="332" r="4" fill="#14161a"/><circle cx="476" cy="332" r="17" fill="#fff" stroke="#14161a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="476" cy="332" r="4" fill="#14161a"/>
+      <path class="run" d="M34 302 H486" fill="none" stroke="#fff" stroke-width="5" stroke-dasharray="22 22"/>
+      <path d="M70 364 V398 M450 364 V398" fill="none" stroke="#14161a" stroke-width="12"/>
+      <g><rect x="20" y="218" width="104" height="81" rx="5" fill="#fff" stroke="#14161a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><path d="M20 236 H124" fill="none" stroke="#14161a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><text x="72.0" y="255" text-anchor="middle" font-size="25">Bulk</text><text x="72.0" y="283" text-anchor="middle" font-size="25">import</text></g>
+      <g><rect x="146" y="218" width="104" height="81" rx="5" fill="#fff" stroke="#14161a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><path d="M146 236 H250" fill="none" stroke="#14161a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><text x="198.0" y="269" text-anchor="middle" font-size="25">Excel</text></g>
+      <g><rect x="272" y="218" width="104" height="81" rx="5" fill="#fff" stroke="#14161a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><path d="M272 236 H376" fill="none" stroke="#14161a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><text x="324.0" y="267" text-anchor="middle" font-size="20">Calendar</text></g>
+      <g><rect x="396" y="218" width="104" height="81" rx="5" fill="#fff" stroke="#14161a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><path d="M396 236 H500" fill="none" stroke="#14161a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><text x="448.0" y="255" text-anchor="middle" font-size="25">Dark</text><text x="448.0" y="283" text-anchor="middle" font-size="25">mode</text></g>
+      <path d="M24 60 H130 Q142 60 142 72 V114 Q142 126 130 126 H86 L70 152 L56 126 H24 Q12 126 12 114 V72 Q12 60 24 60 Z" fill="#fff" stroke="#14161a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><text x="77.0" y="102" text-anchor="middle" font-size="25">Chat!</text>
+      <path d="M170 24 H336 Q348 24 348 36 V78 Q348 90 336 90 H266 L250 116 L236 90 H170 Q158 90 158 78 V36 Q158 24 170 24 Z" fill="#fff" stroke="#14161a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><text x="253.0" y="66" text-anchor="middle" font-size="25">Trade fair!</text>
+      <path d="M384 70 H472 Q484 70 484 82 V124 Q484 136 472 136 H456 L440 162 L426 136 H384 Q372 136 372 124 V82 Q372 70 384 70 Z" fill="#fff" stroke="#14161a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><text x="428.0" y="112" text-anchor="middle" font-size="25">AI!</text>
+    </svg>
+  </div>
+  <div class="tell">
+    <div class="words">
+      <p class="said" hidden></p>
+      <h2 tabindex="-1">Welcome to the feature factory.</h2>
+      <p>That’s the name for a team that ships one feature after another and never checks what became of the last one. The belt doesn’t stop, because shipping counts as success. This is <b>the build trap</b>: the more you ship, the less time is left to see whether it helped.</p>
+      <a class="button" href="#decide">How do we get out?</a>
+    </div>
+    <div class="compare">
+      <figure>
+        <figcaption>What you see</figcaption>
+        <ul class="wall">
+          <li><b>Invoicing</b></li>
+          <li><b>Reporting</b></li>
+          <li><b>Approvals</b></li>
+          <li><b>Bulk import</b></li>
+          <li><b>Comments</b></li>
+          <li><b>Excel import</b></li>
+          <li><b>Templates</b></li>
+          <li><b>Calendar</b></li>
+          <li class="new"><b>Dark mode</b></li>
+        </ul>
+        <div class="card"><b>9 features</b><p>And the next one is on the belt.</p></div>
+      </figure>
+      <figure>
+        <figcaption>With Tacheles</figcaption>
+        <ul class="wall numbers">
+          <li style="--share: 95%"><b>Invoicing</b><span>61<i> of 64</i></span></li>
+          <li style="--share: 81%"><b>Reporting</b><span>52<i> of 64</i></span></li>
+          <li style="--share: 59%"><b>Approvals</b><span>38<i> of 64</i></span></li>
+          <li class="few" style="--share: 14%"><b>Bulk import</b><span>9<i> of 64</i></span></li>
+          <li class="few" style="--share: 9%"><b>Comments</b><span>6<i> of 64</i></span></li>
+          <li class="few" style="--share: 3%"><b>Excel import</b><span>2<i> of 64</i></span></li>
+          <li style="--share: 33%"><b>Templates</b><span>21<i> of 64</i></span></li>
+          <li class="few" style="--share: 6%"><b>Calendar</b><span>4<i> of 64</i></span></li>
+          <li class="new" style="--share: 27%"><b>Dark mode</b><span>17<i> of 64</i></span></li>
+        </ul>
+        <div class="card good"><b>4 of 9</b><p>have fewer than ten customers.</p></div>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="scene yellow" id="decide">
+  <div class="ask">
+    <div class="words">
+      <p class="when">Today</p>
+      <h1 tabindex="-1">Stop the belt. Take a look.</h1>
+      <p>The bulk import had 12 customers the month before. Last month there were 9.</p>
+      <p><b>What do you do with it?</b></p>
+      <div class="choices">
+        <button type="button">Keep it</button>
+        <button type="button">Fix it</button>
+        <button type="button">Cut it</button>
+      </div>
+    </div>
+    <div class="board">
+        <ul class="wall numbers">
+          <li style="--share: 95%"><b>Invoicing</b><span>61<i> of 64</i></span></li>
+          <li style="--share: 81%"><b>Reporting</b><span>52<i> of 64</i></span></li>
+          <li style="--share: 59%"><b>Approvals</b><span>38<i> of 64</i></span></li>
+          <li class="pick few" style="--share: 14%"><b>Bulk import</b><span>9<i> of 64</i></span></li>
+          <li class="few" style="--share: 9%"><b>Comments</b><span>6<i> of 64</i></span></li>
+          <li class="few" style="--share: 3%"><b>Excel import</b><span>2<i> of 64</i></span></li>
+          <li style="--share: 33%"><b>Templates</b><span>21<i> of 64</i></span></li>
+          <li class="few" style="--share: 6%"><b>Calendar</b><span>4<i> of 64</i></span></li>
+          <li style="--share: 27%"><b>Dark mode</b><span>17<i> of 64</i></span></li>
+        </ul>
+    </div>
+  </div>
+  <div class="tell">
+    <div class="words">
+      <p class="said" hidden></p>
+      <h2 tabindex="-1">That was a decision.</h2>
+      <p class="variant"><b>Keep it?</b> Fine, if the 9 can’t work without it. Write down why, and look again in a few weeks.</p>
+      <p class="variant"><b>Fix it?</b> Then call the 3 who stopped before you build anything. And set a goal, such as 30 customers in eight weeks.</p>
+      <p class="variant"><b>Cut it?</b> Tell the 9 first. After that, there’s one thing less to test, explain and repair.</p>
+      <p>None of the three is wrong. <b>The mistake was never to ask.</b></p>
+      <a class="button" href="#end">And now?</a>
+    </div>
+    <div class="board">
+        <ul class="wall numbers">
+          <li style="--share: 95%"><b>Invoicing</b><span>61<i> of 64</i></span></li>
+          <li style="--share: 81%"><b>Reporting</b><span>52<i> of 64</i></span></li>
+          <li style="--share: 59%"><b>Approvals</b><span>38<i> of 64</i></span></li>
+          <li class="pick few" style="--share: 14%"><b>Bulk import</b><span>9<i> of 64</i></span></li>
+          <li class="few" style="--share: 9%"><b>Comments</b><span>6<i> of 64</i></span></li>
+          <li class="few" style="--share: 3%"><b>Excel import</b><span>2<i> of 64</i></span></li>
+          <li style="--share: 33%"><b>Templates</b><span>21<i> of 64</i></span></li>
+          <li class="few" style="--share: 6%"><b>Calendar</b><span>4<i> of 64</i></span></li>
+          <li style="--share: 27%"><b>Dark mode</b><span>17<i> of 64</i></span></li>
+        </ul>
+    </div>
+  </div>
+</section>
+
+<section class="scene night" id="end">
+  <div class="ask">
+    <div class="words">
+      <h1 tabindex="-1">Released isn’t <span class="mark">done.</span></h1>
+      <p>You wanted to help your customers, and shipping is only half of that. The other half is to look: who uses it, who doesn’t, who is leaving?</p>
+      <p><b>Straight talk:</b> Tacheles shows you that every Monday. It can’t get you out of the build trap. That takes a team that stops the belt and decides.</p>
+      <p class="actions">
+        <a class="button" href="https://demo.tacheleshq.com/" target="_blank" rel="noopener" aria-label="Try the demo (opens in a new tab)">Try the demo&nbsp;<span aria-hidden="true">↗</span></a>
+        <a class="button outline" href="../#week">See what Tacheles shows</a>
+        <a class="again" href="#start">Start over</a>
+      </p>
+      <p class="credit">John Cutler made the term “feature factory” popular, and Melissa Perri wrote the book “Escaping the Build Trap”. Neither has anything to do with Tacheles.</p>
+    </div>
+    <div class="paper"><svg class="picture" viewBox="0 0 520 404" role="img" aria-label="The conveyor belt has stopped. On it stands a single box with a question on it: Who needs it?">
+      <rect x="8" y="302" width="504" height="60" rx="30" fill="#555c69" stroke="#14161a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="44" cy="332" r="17" fill="#fff" stroke="#14161a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="44" cy="332" r="4" fill="#14161a"/><circle cx="152" cy="332" r="17" fill="#fff" stroke="#14161a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="152" cy="332" r="4" fill="#14161a"/><circle cx="260" cy="332" r="17" fill="#fff" stroke="#14161a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="260" cy="332" r="4" fill="#14161a"/><circle cx="368" cy="332" r="17" fill="#fff" stroke="#14161a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="368" cy="332" r="4" fill="#14161a"/><circle cx="476" cy="332" r="17" fill="#fff" stroke="#14161a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="476" cy="332" r="4" fill="#14161a"/>
+      <path class="" d="M34 302 H486" fill="none" stroke="#fff" stroke-width="5" stroke-dasharray="22 22"/>
+      <path d="M70 364 V398 M450 364 V398" fill="none" stroke="#14161a" stroke-width="12"/>
+      <g><rect x="150" y="127" width="220" height="172" rx="5" fill="#ffd60a" stroke="#14161a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><path d="M150 145 H370" fill="none" stroke="#14161a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><text x="260.0" y="212" text-anchor="middle" font-size="25">Who</text><text x="260.0" y="239" text-anchor="middle" font-size="25">needs it?</text></g>
+      <g transform="translate(446 226)"><path d="M0 40 V74" fill="none" stroke="#14161a" stroke-width="10"/><path d="M-18 -44 H18 L44 -18 V18 L18 44 H-18 L-44 18 V-18 Z" fill="#c2410c" stroke="#14161a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><text x="0" y="8" text-anchor="middle" font-size="22" style="fill:#fff">STOP</text></g>
+    </svg></div>
+  </div>
+</section>
+
+</main>
+
+<footer>An invented story with sample data.</footer>
+</body>
+</html>
