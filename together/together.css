@@ -1,0 +1,17 @@
+/* Only what the page about working together adds to style.css. */
+.part { grid-template-rows: auto auto 1fr auto auto; }
+.part .between { width: 100%; align-items: center; }
+.part .number { width: 40px; height: 40px; display: grid; place-items: center; background: var(--ink); border-radius: 6px; color: var(--marker); font-size: 1.25rem; font-weight: 900; }
+.part .get { width: 100%; padding-top: 1rem; border-top: 2px solid var(--marker); }
+.note.fog { background: var(--fog); border: 2px solid var(--fog); }
+.note.light, .note.fog { align-content: start; gap: .875rem; padding: 1.625rem; }
+.less .wrap { gap: 2rem; }
+.less h2 { font-size: clamp(2.5rem, 5vw, 4.25rem); }
+.path code { font: 600 .9375rem ui-monospace, Consolas, monospace; }
+.faq { max-width: 52rem; border-top: 2px solid var(--ink); }
+.faq details { border-bottom: 1px solid var(--line); }
+.faq summary { padding: 1rem 0; font-size: 1.1875rem; font-weight: 800; cursor: pointer; }
+.faq p { max-width: 42rem; padding: 0 0 1.25rem; }
+.dark .path li::before { background: var(--marker); color: var(--ink); }
+.dark .path li:not(:last-child)::after { background: var(--marker); }
+.asks h3 { padding-top: .25rem; }
